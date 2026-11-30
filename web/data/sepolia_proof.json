@@ -1,0 +1,614 @@
+{
+  "generatedAt": "2026-11-30T14:45:58.133Z",
+  "network": {
+    "name": "Base Sepolia",
+    "chainId": 84532,
+    "rpcUrl": "https://sepolia.base.org",
+    "explorerBaseUrl": "https://sepolia.basescan.org"
+  },
+  "deployer": "0x338eE75b063883A23BFC1b8928a0b282df9C864C",
+  "usBlockedTestAddress": "0x0000000000000000000000000000000000005555",
+  "gasSummary": {
+    "totalConfirmedTxs": 34,
+    "totalGasUsed": "11795105",
+    "initialBalanceEth": 0.000777290350464717,
+    "remainingBalanceEth": 0.000706519484030036,
+    "actualSpentEth": 0.000070770866,
+    "withinBudgetUnder00012Eth": true
+  },
+  "contracts": {
+    "ClubPolicyGate": "0xe01fb41bc604cf17d79335818ee2f03024cb5de0",
+    "StockGiftCardNFT": "0x26c234c34282d1247e035eef476be32e5c686855",
+    "ConvictionClubHub": "0x0ec06d3884f39f24e63fb8126a7e993a79fbff38",
+    "B20Equities": {
+      "ANTc": "0x4ac24bf28b6c2311e94356ada295a91b5efba1c4",
+      "NVDAc": "0x68c8e7446b9cef15ea2c594248a0ef8cc466ed87",
+      "SPCXc": "0xccf656c7ad3d7ea6d95a0d0d4f71b7de6cca1590",
+      "SNDKc": "0x989d525c5a364523468b7732b83a971dfe0cd9d4"
+    }
+  },
+  "liveChecks": {
+    "usJurisdictionBlockedCheck": {
+      "target": "0x0000000000000000000000000000000000005555",
+      "expectedSelector": "0xda7925d6",
+      "actualRevertData": "0xda7925d6",
+      "verified": true
+    },
+    "antcSplit2xInvarianceCheck": {
+      "liveMultiplier18": "2000000000000000000",
+      "memberEconomicUsd": 3865.6,
+      "memberTier": "Whale",
+      "sqrtVotePower": 6217,
+      "holderPerkClaimed": true,
+      "whalePerkClaimedPostSplit": true
+    },
+    "sndkcRedeemZeroLeakCheck": {
+      "cardId": 3,
+      "totalLockedByEquity": "0",
+      "vaultTokenBalance": "0",
+      "zeroWeiLeakVerified": true
+    }
+  },
+  "liveGiftCards": [
+    {
+      "tokenId": 1,
+      "symbol": "ANTc",
+      "status": "ACTIVE_2X_SPLIT",
+      "uri": "data:application/json;base64,eyJuYW1lIjoiU3RvY2tDbHViIEdpZnQgIzEgKCRBTlRjKSIsImRlc2NyaXB0aW9uIjoiMTAwJSBvbi1jaGFpbiBkeW5hbWljIEIyMCBTdG9jayBHaWZ0IENhcmQgb24gQmFzZSBTZXBvbGlhLiBMaXZlIGVjb25vbWljIGJhbGFuY2UgYXV0by1hZGp1c3RzIHdpdGggY29ycG9yYXRlLWFjdGlvbiBtdWx0aXBsaWVycy4iLCJpbWFnZSI6ImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsUEhOMlp5QjRiV3h1Y3owaWFIUjBjRG92TDNkM2R5NTNNeTV2Y21jdk1qQXdNQzl6ZG1jaUlIWnBaWGRDYjNnOUlqQWdNQ0EwTWpBZ01qWXdJaUIzYVdSMGFEMGlOREl3SWlCb1pXbG5hSFE5SWpJMk1DSStQR1JsWm5NK1BHeHBibVZoY2tkeVlXUnBaVzUwSUdsa1BTSmlaeUlnZURFOUlqQWxJaUI1TVQwaU1DVWlJSGd5UFNJeE1EQWxJaUI1TWowaU1UQXdKU0krUEhOMGIzQWdiMlptYzJWMFBTSXdKU0lnYzNSdmNDMWpiMnh2Y2owaUl6QkNNVEF5UlNJdlBqeHpkRzl3SUc5bVpuTmxkRDBpTlRVbElpQnpkRzl3TFdOdmJHOXlQU0lqTVVRMFJVUTRJaTgrUEhOMGIzQWdiMlptYzJWMFBTSXhNREFsSWlCemRHOXdMV052Ykc5eVBTSWpOME16UVVWRUlpOCtQQzlzYVc1bFlYSkhjbUZrYVdWdWRENDhiR2x1WldGeVIzSmhaR2xsYm5RZ2FXUTlJbVp2YVd3aUlIZ3hQU0l3SlNJZ2VURTlJakFsSWlCNE1qMGlNVEF3SlNJZ2VUSTlJakFsSWo0OGMzUnZjQ0J2Wm1aelpYUTlJakFsSWlCemRHOXdMV052Ykc5eVBTSWpNemhDUkVZNElpQnpkRzl3TFc5d1lXTnBkSGs5SWpBdU16VWlMejQ4YzNSdmNDQnZabVp6WlhROUlqVXdKU0lnYzNSdmNDMWpiMnh2Y2owaUkwWkdSa1pHUmlJZ2MzUnZjQzF2Y0dGamFYUjVQU0l3TGpFeUlpOCtQSE4wYjNBZ2IyWm1jMlYwUFNJeE1EQWxJaUJ6ZEc5d0xXTnZiRzl5UFNJak16aENSRVk0SWlCemRHOXdMVzl3WVdOcGRIazlJakF1TkRVaUx6NDhMMnhwYm1WaGNrZHlZV1JwWlc1MFBqd3ZaR1ZtY3o0OGNtVmpkQ0IzYVdSMGFEMGlOREl3SWlCb1pXbG5hSFE5SWpJMk1DSWdjbmc5SWpJeUlpQm1hV3hzUFNKMWNtd29JMkpuS1NJdlBqeHlaV04wSUhnOUlqZ2lJSGs5SWpnaUlIZHBaSFJvUFNJME1EUWlJR2hsYVdkb2REMGlNalEwSWlCeWVEMGlNVFlpSUdacGJHdzlJbTV2Ym1VaUlITjBjbTlyWlQwaWRYSnNLQ05tYjJsc0tTSWdjM1J5YjJ0bExYZHBaSFJvUFNJeUlpOCtQR05wY21Oc1pTQmplRDBpTXpZMklpQmplVDBpTkRnaUlISTlJalUySWlCbWFXeHNQU0lqTXpoQ1JFWTRJaUJtYVd4c0xXOXdZV05wZEhrOUlqQXVNVFFpTHo0OFkybHlZMnhsSUdONFBTSTFNaUlnWTNrOUlqSXlNaUlnY2owaU5EWWlJR1pwYkd3OUlpTkdSa1pHUmtZaUlHWnBiR3d0YjNCaFkybDBlVDBpTUM0d05pSXZQangwWlhoMElIZzlJakkwSWlCNVBTSXpOQ0lnWm1sc2JEMGlJMFV5UlRoR01DSWdabTl1ZEMxbVlXMXBiSGs5SW0xdmJtOXpjR0ZqWlNJZ1ptOXVkQzF6YVhwbFBTSXhNU0lnWm05dWRDMTNaV2xuYUhROUlqY3dNQ0lnYkdWMGRHVnlMWE53WVdOcGJtYzlJakV1TmlJK1UxUlBRMHREVEZWQ0lDOHZJRUpCVTBVZ1FqSXdQQzkwWlhoMFBqeHlaV04wSUhnOUlqSTFOaUlnZVQwaU1UZ2lJSGRwWkhSb1BTSXhOREFpSUdobGFXZG9kRDBpTWpJaUlISjRQU0l4TVNJZ1ptbHNiRDBpSXpCQ01URXlNQ0lnWm1sc2JDMXZjR0ZqYVhSNVBTSXdMalU0SWlCemRISnZhMlU5SWlNek9FSkVSamdpSUhOMGNtOXJaUzF2Y0dGamFYUjVQU0l3TGpjaUx6NDhkR1Y0ZENCNFBTSXpNallpSUhrOUlqTXpJaUIwWlhoMExXRnVZMmh2Y2owaWJXbGtaR3hsSWlCbWFXeHNQU0lqTXpoQ1JFWTRJaUJtYjI1MExXWmhiV2xzZVQwaWMyRnVjeTF6WlhKcFppSWdabTl1ZEMxemFYcGxQU0l4TUNJZ1ptOXVkQzEzWldsbmFIUTlJamN3TUNJK1VFbFBUa1ZGVWp3dmRHVjRkRDQ4ZEdWNGRDQjRQU0l5TkNJZ2VUMGlPRGdpSUdacGJHdzlJaU5HUmtaR1JrWWlJR1p2Ym5RdFptRnRhV3g1UFNKellXNXpMWE5sY21sbUlpQm1iMjUwTFhOcGVtVTlJak0wSWlCbWIyNTBMWGRsYVdkb2REMGlPREF3SWo0a1FVNVVZend2ZEdWNGRENDhkR1Y0ZENCNFBTSXlOQ0lnZVQwaU1USXlJaUJtYVd4c1BTSWpNemhDUkVZNElpQm1iMjUwTFdaaGJXbHNlVDBpYlc5dWIzTndZV05sSWlCbWIyNTBMWE5wZW1VOUlqSXlJaUJtYjI1MExYZGxhV2RvZEQwaU56QXdJajR5TUM0d01EQXdJSE5vWVhKbGN6d3ZkR1Y0ZEQ0OGRHVjRkQ0I0UFNJeU5DSWdlVDBpTVRReUlpQm1hV3hzUFNJalEwSkVOVVV4SWlCbWIyNTBMV1poYldsc2VUMGliVzl1YjNOd1lXTmxJaUJtYjI1MExYTnBlbVU5SWpFeElqNU1TVlpGSUVJeU1DQk5WVXhVU1ZCTVNVVlNPaUF5TGpBd01EQjRQQzkwWlhoMFBqeHlaV04wSUhnOUlqSTBJaUI1UFNJeE5UZ2lJSGRwWkhSb1BTSXpOeklpSUdobGFXZG9kRDBpTkRRaUlISjRQU0l4TUNJZ1ptbHNiRDBpSXpBNU1FUXhSaUlnWm1sc2JDMXZjR0ZqYVhSNVBTSXdMalV5SWlCemRISnZhMlU5SWlOR1JrWkdSa1lpSUhOMGNtOXJaUzF2Y0dGamFYUjVQU0l3TGpFMElpOCtQSFJsZUhRZ2VEMGlNellpSUhrOUlqRTROU0lnWm1sc2JEMGlJMFk0UmtGR1F5SWdabTl1ZEMxbVlXMXBiSGs5SW5OaGJuTXRjMlZ5YVdZaUlHWnZiblF0YzJsNlpUMGlNVE1pUGlaeGRXOTBPMWRsYkdOdmJXVWdkRzhnUW1GelpTQkJTU0JRYVc5dVpXVnljeUVtY1hWdmREczhMM1JsZUhRK1BISmxZM1FnZUQwaU1qUWlJSGs5SWpJeE5pSWdkMmxrZEdnOUlqSTBPQ0lnYUdWcFoyaDBQU0l5TkNJZ2NuZzlJakV5SWlCbWFXeHNQU0lqTURrd1JERkdJaUJtYVd4c0xXOXdZV05wZEhrOUlqQXVOalVpSUhOMGNtOXJaVDBpSXpNMFJETTVPU0lnYzNSeWIydGxMVzl3WVdOcGRIazlJakF1TnpVaUx6NDhZMmx5WTJ4bElHTjRQU0kwTUNJZ1kzazlJakl5T0NJZ2NqMGlOQzQxSWlCbWFXeHNQU0lqTXpSRU16azVJaTgrUEhSbGVIUWdlRDBpTlRJaUlIazlJakl6TWlJZ1ptbHNiRDBpSXpNMFJETTVPU0lnWm05dWRDMW1ZVzFwYkhrOUltMXZibTl6Y0dGalpTSWdabTl1ZEMxemFYcGxQU0l4TUNJZ1ptOXVkQzEzWldsbmFIUTlJamN3TUNJK1FVTlVTVlpGSUVkSlJsUWdMU0JTUlVSRlJVMUJRa3hGUEM5MFpYaDBQangwWlhoMElIZzlJak01TmlJZ2VUMGlNak15SWlCMFpYaDBMV0Z1WTJodmNqMGlaVzVrSWlCbWFXeHNQU0lqUlRKRk9FWXdJaUJtYjI1MExXWmhiV2xzZVQwaWJXOXViM053WVdObElpQm1iMjUwTFhOcGVtVTlJakV5SWlCbWIyNTBMWGRsYVdkb2REMGlOekF3SWo0ak1Ud3ZkR1Y0ZEQ0OEwzTjJaejQ9IiwiYXR0cmlidXRlcyI6W3sidHJhaXRfdHlwZSI6IlRpY2tlciIsInZhbHVlIjoiQU5UYyJ9LHsidHJhaXRfdHlwZSI6IkVkaXRpb24iLCJ2YWx1ZSI6IlBJT05FRVIifSx7InRyYWl0X3R5cGUiOiJTdGF0dXMiLCJ2YWx1ZSI6IkFjdGl2ZSBSZWRlZW1hYmxlIEdpZnQifSx7InRyYWl0X3R5cGUiOiJFZmZlY3RpdmUgQjIwIFNoYXJlcyIsInZhbHVlIjoiMjAuMDAwMCJ9LHsidHJhaXRfdHlwZSI6IlJhdyBVbml0cyIsInZhbHVlIjoiMTAuMDAwMCJ9LHsidHJhaXRfdHlwZSI6IkxpdmUgTXVsdGlwbGllciIsInZhbHVlIjoiMi4wMDAweCJ9XX0=",
+      "metadata": {
+        "name": "StockClub Gift #1 ($ANTc)",
+        "description": "100% on-chain dynamic B20 Stock Gift Card on Base Sepolia. Live economic balance auto-adjusts with corporate-action multipliers.",
+        "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MjAgMjYwIiB3aWR0aD0iNDIwIiBoZWlnaHQ9IjI2MCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiZyIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzBCMTAyRSIvPjxzdG9wIG9mZnNldD0iNTUlIiBzdG9wLWNvbG9yPSIjMUQ0RUQ4Ii8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjN0MzQUVEIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImZvaWwiIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjAlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMzhCREY4IiBzdG9wLW9wYWNpdHk9IjAuMzUiLz48c3RvcCBvZmZzZXQ9IjUwJSIgc3RvcC1jb2xvcj0iI0ZGRkZGRiIgc3RvcC1vcGFjaXR5PSIwLjEyIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMzhCREY4IiBzdG9wLW9wYWNpdHk9IjAuNDUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNDIwIiBoZWlnaHQ9IjI2MCIgcng9IjIyIiBmaWxsPSJ1cmwoI2JnKSIvPjxyZWN0IHg9IjgiIHk9IjgiIHdpZHRoPSI0MDQiIGhlaWdodD0iMjQ0IiByeD0iMTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNmb2lsKSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMzY2IiBjeT0iNDgiIHI9IjU2IiBmaWxsPSIjMzhCREY4IiBmaWxsLW9wYWNpdHk9IjAuMTQiLz48Y2lyY2xlIGN4PSI1MiIgY3k9IjIyMiIgcj0iNDYiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMC4wNiIvPjx0ZXh0IHg9IjI0IiB5PSIzNCIgZmlsbD0iI0UyRThGMCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgbGV0dGVyLXNwYWNpbmc9IjEuNiI+U1RPQ0tDTFVCIC8vIEJBU0UgQjIwPC90ZXh0PjxyZWN0IHg9IjI1NiIgeT0iMTgiIHdpZHRoPSIxNDAiIGhlaWdodD0iMjIiIHJ4PSIxMSIgZmlsbD0iIzBCMTEyMCIgZmlsbC1vcGFjaXR5PSIwLjU4IiBzdHJva2U9IiMzOEJERjgiIHN0cm9rZS1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSIzMjYiIHk9IjMzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzhCREY4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjcwMCI+UElPTkVFUjwvdGV4dD48dGV4dCB4PSIyNCIgeT0iODgiIGZpbGw9IiNGRkZGRkYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjM0IiBmb250LXdlaWdodD0iODAwIj4kQU5UYzwvdGV4dD48dGV4dCB4PSIyNCIgeT0iMTIyIiBmaWxsPSIjMzhCREY4IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjIyIiBmb250LXdlaWdodD0iNzAwIj4yMC4wMDAwIHNoYXJlczwvdGV4dD48dGV4dCB4PSIyNCIgeT0iMTQyIiBmaWxsPSIjQ0JENUUxIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj5MSVZFIEIyMCBNVUxUSVBMSUVSOiAyLjAwMDB4PC90ZXh0PjxyZWN0IHg9IjI0IiB5PSIxNTgiIHdpZHRoPSIzNzIiIGhlaWdodD0iNDQiIHJ4PSIxMCIgZmlsbD0iIzA5MEQxRiIgZmlsbC1vcGFjaXR5PSIwLjUyIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS1vcGFjaXR5PSIwLjE0Ii8+PHRleHQgeD0iMzYiIHk9IjE4NSIgZmlsbD0iI0Y4RkFGQyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiPiZxdW90O1dlbGNvbWUgdG8gQmFzZSBBSSBQaW9uZWVycyEmcXVvdDs8L3RleHQ+PHJlY3QgeD0iMjQiIHk9IjIxNiIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNCIgcng9IjEyIiBmaWxsPSIjMDkwRDFGIiBmaWxsLW9wYWNpdHk9IjAuNjUiIHN0cm9rZT0iIzM0RDM5OSIgc3Ryb2tlLW9wYWNpdHk9IjAuNzUiLz48Y2lyY2xlIGN4PSI0MCIgY3k9IjIyOCIgcj0iNC41IiBmaWxsPSIjMzREMzk5Ii8+PHRleHQgeD0iNTIiIHk9IjIzMiIgZmlsbD0iIzM0RDM5OSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjcwMCI+QUNUSVZFIEdJRlQgLSBSRURFRU1BQkxFPC90ZXh0Pjx0ZXh0IHg9IjM5NiIgeT0iMjMyIiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjRTJFOEYwIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNzAwIj4jMTwvdGV4dD48L3N2Zz4=",
+        "attributes": [
+          {
+            "trait_type": "Ticker",
+            "value": "ANTc"
+          },
+          {
+            "trait_type": "Edition",
+            "value": "PIONEER"
+          },
+          {
+            "trait_type": "Status",
+            "value": "Active Redeemable Gift"
+          },
+          {
+            "trait_type": "Effective B20 Shares",
+            "value": "20.0000"
+          },
+          {
+            "trait_type": "Raw Units",
+            "value": "10.0000"
+          },
+          {
+            "trait_type": "Live Multiplier",
+            "value": "2.0000x"
+          }
+        ]
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"420\" height=\"260\"><defs><linearGradient id=\"bg\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#0B102E\"/><stop offset=\"55%\" stop-color=\"#1D4ED8\"/><stop offset=\"100%\" stop-color=\"#7C3AED\"/></linearGradient><linearGradient id=\"foil\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" stop-color=\"#38BDF8\" stop-opacity=\"0.35\"/><stop offset=\"50%\" stop-color=\"#FFFFFF\" stop-opacity=\"0.12\"/><stop offset=\"100%\" stop-color=\"#38BDF8\" stop-opacity=\"0.45\"/></linearGradient></defs><rect width=\"420\" height=\"260\" rx=\"22\" fill=\"url(#bg)\"/><rect x=\"8\" y=\"8\" width=\"404\" height=\"244\" rx=\"16\" fill=\"none\" stroke=\"url(#foil)\" stroke-width=\"2\"/><circle cx=\"366\" cy=\"48\" r=\"56\" fill=\"#38BDF8\" fill-opacity=\"0.14\"/><circle cx=\"52\" cy=\"222\" r=\"46\" fill=\"#FFFFFF\" fill-opacity=\"0.06\"/><text x=\"24\" y=\"34\" fill=\"#E2E8F0\" font-family=\"monospace\" font-size=\"11\" font-weight=\"700\" letter-spacing=\"1.6\">STOCKCLUB // BASE B20</text><rect x=\"256\" y=\"18\" width=\"140\" height=\"22\" rx=\"11\" fill=\"#0B1120\" fill-opacity=\"0.58\" stroke=\"#38BDF8\" stroke-opacity=\"0.7\"/><text x=\"326\" y=\"33\" text-anchor=\"middle\" fill=\"#38BDF8\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\">PIONEER</text><text x=\"24\" y=\"88\" fill=\"#FFFFFF\" font-family=\"sans-serif\" font-size=\"34\" font-weight=\"800\">$ANTc</text><text x=\"24\" y=\"122\" fill=\"#38BDF8\" font-family=\"monospace\" font-size=\"22\" font-weight=\"700\">20.0000 shares</text><text x=\"24\" y=\"142\" fill=\"#CBD5E1\" font-family=\"monospace\" font-size=\"11\">LIVE B20 MULTIPLIER: 2.0000x</text><rect x=\"24\" y=\"158\" width=\"372\" height=\"44\" rx=\"10\" fill=\"#090D1F\" fill-opacity=\"0.52\" stroke=\"#FFFFFF\" stroke-opacity=\"0.14\"/><text x=\"36\" y=\"185\" fill=\"#F8FAFC\" font-family=\"sans-serif\" font-size=\"13\">&quot;Welcome to Base AI Pioneers!&quot;</text><rect x=\"24\" y=\"216\" width=\"248\" height=\"24\" rx=\"12\" fill=\"#090D1F\" fill-opacity=\"0.65\" stroke=\"#34D399\" stroke-opacity=\"0.75\"/><circle cx=\"40\" cy=\"228\" r=\"4.5\" fill=\"#34D399\"/><text x=\"52\" y=\"232\" fill=\"#34D399\" font-family=\"monospace\" font-size=\"10\" font-weight=\"700\">ACTIVE GIFT - REDEEMABLE</text><text x=\"396\" y=\"232\" text-anchor=\"end\" fill=\"#E2E8F0\" font-family=\"monospace\" font-size=\"12\" font-weight=\"700\">#1</text></svg>"
+    },
+    {
+      "tokenId": 2,
+      "symbol": "SPCXc",
+      "status": "ACTIVE",
+      "uri": "data:application/json;base64,eyJuYW1lIjoiU3RvY2tDbHViIEdpZnQgIzIgKCRTUENYYykiLCJkZXNjcmlwdGlvbiI6IjEwMCUgb24tY2hhaW4gZHluYW1pYyBCMjAgU3RvY2sgR2lmdCBDYXJkIG9uIEJhc2UgU2Vwb2xpYS4gTGl2ZSBlY29ub21pYyBiYWxhbmNlIGF1dG8tYWRqdXN0cyB3aXRoIGNvcnBvcmF0ZS1hY3Rpb24gbXVsdGlwbGllcnMuIiwiaW1hZ2UiOiJkYXRhOmltYWdlL3N2Zyt4bWw7YmFzZTY0LFBITjJaeUI0Yld4dWN6MGlhSFIwY0RvdkwzZDNkeTUzTXk1dmNtY3ZNakF3TUM5emRtY2lJSFpwWlhkQ2IzZzlJakFnTUNBME1qQWdNall3SWlCM2FXUjBhRDBpTkRJd0lpQm9aV2xuYUhROUlqSTJNQ0krUEdSbFpuTStQR3hwYm1WaGNrZHlZV1JwWlc1MElHbGtQU0ppWnlJZ2VERTlJakFsSWlCNU1UMGlNQ1VpSUhneVBTSXhNREFsSWlCNU1qMGlNVEF3SlNJK1BITjBiM0FnYjJabWMyVjBQU0l3SlNJZ2MzUnZjQzFqYjJ4dmNqMGlJekEyTUVFeFJTSXZQanh6ZEc5d0lHOW1abk5sZEQwaU5UVWxJaUJ6ZEc5d0xXTnZiRzl5UFNJak1VVXhRalJDSWk4K1BITjBiM0FnYjJabWMyVjBQU0l4TURBbElpQnpkRzl3TFdOdmJHOXlQU0lqTURnNU1VSXlJaTgrUEM5c2FXNWxZWEpIY21Ga2FXVnVkRDQ4YkdsdVpXRnlSM0poWkdsbGJuUWdhV1E5SW1admFXd2lJSGd4UFNJd0pTSWdlVEU5SWpBbElpQjRNajBpTVRBd0pTSWdlVEk5SWpBbElqNDhjM1J2Y0NCdlptWnpaWFE5SWpBbElpQnpkRzl3TFdOdmJHOXlQU0lqTWpKRU0wVkZJaUJ6ZEc5d0xXOXdZV05wZEhrOUlqQXVNelVpTHo0OGMzUnZjQ0J2Wm1aelpYUTlJalV3SlNJZ2MzUnZjQzFqYjJ4dmNqMGlJMFpHUmtaR1JpSWdjM1J2Y0MxdmNHRmphWFI1UFNJd0xqRXlJaTgrUEhOMGIzQWdiMlptYzJWMFBTSXhNREFsSWlCemRHOXdMV052Ykc5eVBTSWpNakpFTTBWRklpQnpkRzl3TFc5d1lXTnBkSGs5SWpBdU5EVWlMejQ4TDJ4cGJtVmhja2R5WVdScFpXNTBQand2WkdWbWN6NDhjbVZqZENCM2FXUjBhRDBpTkRJd0lpQm9aV2xuYUhROUlqSTJNQ0lnY25nOUlqSXlJaUJtYVd4c1BTSjFjbXdvSTJKbktTSXZQanh5WldOMElIZzlJamdpSUhrOUlqZ2lJSGRwWkhSb1BTSTBNRFFpSUdobGFXZG9kRDBpTWpRMElpQnllRDBpTVRZaUlHWnBiR3c5SW01dmJtVWlJSE4wY205clpUMGlkWEpzS0NObWIybHNLU0lnYzNSeWIydGxMWGRwWkhSb1BTSXlJaTgrUEdOcGNtTnNaU0JqZUQwaU16WTJJaUJqZVQwaU5EZ2lJSEk5SWpVMklpQm1hV3hzUFNJak1qSkVNMFZGSWlCbWFXeHNMVzl3WVdOcGRIazlJakF1TVRRaUx6NDhZMmx5WTJ4bElHTjRQU0kxTWlJZ1kzazlJakl5TWlJZ2NqMGlORFlpSUdacGJHdzlJaU5HUmtaR1JrWWlJR1pwYkd3dGIzQmhZMmwwZVQwaU1DNHdOaUl2UGp4MFpYaDBJSGc5SWpJMElpQjVQU0l6TkNJZ1ptbHNiRDBpSTBVeVJUaEdNQ0lnWm05dWRDMW1ZVzFwYkhrOUltMXZibTl6Y0dGalpTSWdabTl1ZEMxemFYcGxQU0l4TVNJZ1ptOXVkQzEzWldsbmFIUTlJamN3TUNJZ2JHVjBkR1Z5TFhOd1lXTnBibWM5SWpFdU5pSStVMVJQUTB0RFRGVkNJQzh2SUVKQlUwVWdRakl3UEM5MFpYaDBQanh5WldOMElIZzlJakkxTmlJZ2VUMGlNVGdpSUhkcFpIUm9QU0l4TkRBaUlHaGxhV2RvZEQwaU1qSWlJSEo0UFNJeE1TSWdabWxzYkQwaUl6QkNNVEV5TUNJZ1ptbHNiQzF2Y0dGamFYUjVQU0l3TGpVNElpQnpkSEp2YTJVOUlpTXlNa1F6UlVVaUlITjBjbTlyWlMxdmNHRmphWFI1UFNJd0xqY2lMejQ4ZEdWNGRDQjRQU0l6TWpZaUlIazlJak16SWlCMFpYaDBMV0Z1WTJodmNqMGliV2xrWkd4bElpQm1hV3hzUFNJak1qSkVNMFZGSWlCbWIyNTBMV1poYldsc2VUMGljMkZ1Y3kxelpYSnBaaUlnWm05dWRDMXphWHBsUFNJeE1DSWdabTl1ZEMxM1pXbG5hSFE5SWpjd01DSStUMUpDU1ZRZ1EweFZRand2ZEdWNGRENDhkR1Y0ZENCNFBTSXlOQ0lnZVQwaU9EZ2lJR1pwYkd3OUlpTkdSa1pHUmtZaUlHWnZiblF0Wm1GdGFXeDVQU0p6WVc1ekxYTmxjbWxtSWlCbWIyNTBMWE5wZW1VOUlqTTBJaUJtYjI1MExYZGxhV2RvZEQwaU9EQXdJajRrVTFCRFdHTThMM1JsZUhRK1BIUmxlSFFnZUQwaU1qUWlJSGs5SWpFeU1pSWdabWxzYkQwaUl6SXlSRE5GUlNJZ1ptOXVkQzFtWVcxcGJIazlJbTF2Ym05emNHRmpaU0lnWm05dWRDMXphWHBsUFNJeU1pSWdabTl1ZEMxM1pXbG5hSFE5SWpjd01DSStOUzR3TURBd0lITm9ZWEpsY3p3dmRHVjRkRDQ4ZEdWNGRDQjRQU0l5TkNJZ2VUMGlNVFF5SWlCbWFXeHNQU0lqUTBKRU5VVXhJaUJtYjI1MExXWmhiV2xzZVQwaWJXOXViM053WVdObElpQm1iMjUwTFhOcGVtVTlJakV4SWo1TVNWWkZJRUl5TUNCTlZVeFVTVkJNU1VWU09pQXhMakF3TURCNFBDOTBaWGgwUGp4eVpXTjBJSGc5SWpJMElpQjVQU0l4TlRnaUlIZHBaSFJvUFNJek56SWlJR2hsYVdkb2REMGlORFFpSUhKNFBTSXhNQ0lnWm1sc2JEMGlJekE1TUVReFJpSWdabWxzYkMxdmNHRmphWFI1UFNJd0xqVXlJaUJ6ZEhKdmEyVTlJaU5HUmtaR1JrWWlJSE4wY205clpTMXZjR0ZqYVhSNVBTSXdMakUwSWk4K1BIUmxlSFFnZUQwaU16WWlJSGs5SWpFNE5TSWdabWxzYkQwaUkwWTRSa0ZHUXlJZ1ptOXVkQzFtWVcxcGJIazlJbk5oYm5NdGMyVnlhV1lpSUdadmJuUXRjMmw2WlQwaU1UTWlQaVp4ZFc5ME8wNWxlSFFnYzNSdmNDQk5ZWEp6SUc5dUlFSmhjMlVoSm5GMWIzUTdQQzkwWlhoMFBqeHlaV04wSUhnOUlqSTBJaUI1UFNJeU1UWWlJSGRwWkhSb1BTSXlORGdpSUdobGFXZG9kRDBpTWpRaUlISjRQU0l4TWlJZ1ptbHNiRDBpSXpBNU1FUXhSaUlnWm1sc2JDMXZjR0ZqYVhSNVBTSXdMalkxSWlCemRISnZhMlU5SWlNek5FUXpPVGtpSUhOMGNtOXJaUzF2Y0dGamFYUjVQU0l3TGpjMUlpOCtQR05wY21Oc1pTQmplRDBpTkRBaUlHTjVQU0l5TWpnaUlISTlJalF1TlNJZ1ptbHNiRDBpSXpNMFJETTVPU0l2UGp4MFpYaDBJSGc5SWpVeUlpQjVQU0l5TXpJaUlHWnBiR3c5SWlNek5FUXpPVGtpSUdadmJuUXRabUZ0YVd4NVBTSnRiMjV2YzNCaFkyVWlJR1p2Ym5RdGMybDZaVDBpTVRBaUlHWnZiblF0ZDJWcFoyaDBQU0kzTURBaVBrRkRWRWxXUlNCSFNVWlVJQzBnVWtWRVJVVk5RVUpNUlR3dmRHVjRkRDQ4ZEdWNGRDQjRQU0l6T1RZaUlIazlJakl6TWlJZ2RHVjRkQzFoYm1Ob2IzSTlJbVZ1WkNJZ1ptbHNiRDBpSTBVeVJUaEdNQ0lnWm05dWRDMW1ZVzFwYkhrOUltMXZibTl6Y0dGalpTSWdabTl1ZEMxemFYcGxQU0l4TWlJZ1ptOXVkQzEzWldsbmFIUTlJamN3TUNJK0l6SThMM1JsZUhRK1BDOXpkbWMrIiwiYXR0cmlidXRlcyI6W3sidHJhaXRfdHlwZSI6IlRpY2tlciIsInZhbHVlIjoiU1BDWGMifSx7InRyYWl0X3R5cGUiOiJFZGl0aW9uIiwidmFsdWUiOiJPUkJJVCBDTFVCIn0seyJ0cmFpdF90eXBlIjoiU3RhdHVzIiwidmFsdWUiOiJBY3RpdmUgUmVkZWVtYWJsZSBHaWZ0In0seyJ0cmFpdF90eXBlIjoiRWZmZWN0aXZlIEIyMCBTaGFyZXMiLCJ2YWx1ZSI6IjUuMDAwMCJ9LHsidHJhaXRfdHlwZSI6IlJhdyBVbml0cyIsInZhbHVlIjoiNS4wMDAwIn0seyJ0cmFpdF90eXBlIjoiTGl2ZSBNdWx0aXBsaWVyIiwidmFsdWUiOiIxLjAwMDB4In1dfQ==",
+      "metadata": {
+        "name": "StockClub Gift #2 ($SPCXc)",
+        "description": "100% on-chain dynamic B20 Stock Gift Card on Base Sepolia. Live economic balance auto-adjusts with corporate-action multipliers.",
+        "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MjAgMjYwIiB3aWR0aD0iNDIwIiBoZWlnaHQ9IjI2MCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiZyIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzA2MEExRSIvPjxzdG9wIG9mZnNldD0iNTUlIiBzdG9wLWNvbG9yPSIjMUUxQjRCIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDg5MUIyIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImZvaWwiIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjAlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMjJEM0VFIiBzdG9wLW9wYWNpdHk9IjAuMzUiLz48c3RvcCBvZmZzZXQ9IjUwJSIgc3RvcC1jb2xvcj0iI0ZGRkZGRiIgc3RvcC1vcGFjaXR5PSIwLjEyIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMjJEM0VFIiBzdG9wLW9wYWNpdHk9IjAuNDUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNDIwIiBoZWlnaHQ9IjI2MCIgcng9IjIyIiBmaWxsPSJ1cmwoI2JnKSIvPjxyZWN0IHg9IjgiIHk9IjgiIHdpZHRoPSI0MDQiIGhlaWdodD0iMjQ0IiByeD0iMTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNmb2lsKSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMzY2IiBjeT0iNDgiIHI9IjU2IiBmaWxsPSIjMjJEM0VFIiBmaWxsLW9wYWNpdHk9IjAuMTQiLz48Y2lyY2xlIGN4PSI1MiIgY3k9IjIyMiIgcj0iNDYiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMC4wNiIvPjx0ZXh0IHg9IjI0IiB5PSIzNCIgZmlsbD0iI0UyRThGMCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgbGV0dGVyLXNwYWNpbmc9IjEuNiI+U1RPQ0tDTFVCIC8vIEJBU0UgQjIwPC90ZXh0PjxyZWN0IHg9IjI1NiIgeT0iMTgiIHdpZHRoPSIxNDAiIGhlaWdodD0iMjIiIHJ4PSIxMSIgZmlsbD0iIzBCMTEyMCIgZmlsbC1vcGFjaXR5PSIwLjU4IiBzdHJva2U9IiMyMkQzRUUiIHN0cm9rZS1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSIzMjYiIHk9IjMzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjJEM0VFIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjcwMCI+T1JCSVQgQ0xVQjwvdGV4dD48dGV4dCB4PSIyNCIgeT0iODgiIGZpbGw9IiNGRkZGRkYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjM0IiBmb250LXdlaWdodD0iODAwIj4kU1BDWGM8L3RleHQ+PHRleHQgeD0iMjQiIHk9IjEyMiIgZmlsbD0iIzIyRDNFRSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIyMiIgZm9udC13ZWlnaHQ9IjcwMCI+NS4wMDAwIHNoYXJlczwvdGV4dD48dGV4dCB4PSIyNCIgeT0iMTQyIiBmaWxsPSIjQ0JENUUxIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj5MSVZFIEIyMCBNVUxUSVBMSUVSOiAxLjAwMDB4PC90ZXh0PjxyZWN0IHg9IjI0IiB5PSIxNTgiIHdpZHRoPSIzNzIiIGhlaWdodD0iNDQiIHJ4PSIxMCIgZmlsbD0iIzA5MEQxRiIgZmlsbC1vcGFjaXR5PSIwLjUyIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS1vcGFjaXR5PSIwLjE0Ii8+PHRleHQgeD0iMzYiIHk9IjE4NSIgZmlsbD0iI0Y4RkFGQyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiPiZxdW90O05leHQgc3RvcCBNYXJzIG9uIEJhc2UhJnF1b3Q7PC90ZXh0PjxyZWN0IHg9IjI0IiB5PSIyMTYiIHdpZHRoPSIyNDgiIGhlaWdodD0iMjQiIHJ4PSIxMiIgZmlsbD0iIzA5MEQxRiIgZmlsbC1vcGFjaXR5PSIwLjY1IiBzdHJva2U9IiMzNEQzOTkiIHN0cm9rZS1vcGFjaXR5PSIwLjc1Ii8+PGNpcmNsZSBjeD0iNDAiIGN5PSIyMjgiIHI9IjQuNSIgZmlsbD0iIzM0RDM5OSIvPjx0ZXh0IHg9IjUyIiB5PSIyMzIiIGZpbGw9IiMzNEQzOTkiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSI3MDAiPkFDVElWRSBHSUZUIC0gUkVERUVNQUJMRTwvdGV4dD48dGV4dCB4PSIzOTYiIHk9IjIzMiIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iI0UyRThGMCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCI+IzI8L3RleHQ+PC9zdmc+",
+        "attributes": [
+          {
+            "trait_type": "Ticker",
+            "value": "SPCXc"
+          },
+          {
+            "trait_type": "Edition",
+            "value": "ORBIT CLUB"
+          },
+          {
+            "trait_type": "Status",
+            "value": "Active Redeemable Gift"
+          },
+          {
+            "trait_type": "Effective B20 Shares",
+            "value": "5.0000"
+          },
+          {
+            "trait_type": "Raw Units",
+            "value": "5.0000"
+          },
+          {
+            "trait_type": "Live Multiplier",
+            "value": "1.0000x"
+          }
+        ]
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"420\" height=\"260\"><defs><linearGradient id=\"bg\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#060A1E\"/><stop offset=\"55%\" stop-color=\"#1E1B4B\"/><stop offset=\"100%\" stop-color=\"#0891B2\"/></linearGradient><linearGradient id=\"foil\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" stop-color=\"#22D3EE\" stop-opacity=\"0.35\"/><stop offset=\"50%\" stop-color=\"#FFFFFF\" stop-opacity=\"0.12\"/><stop offset=\"100%\" stop-color=\"#22D3EE\" stop-opacity=\"0.45\"/></linearGradient></defs><rect width=\"420\" height=\"260\" rx=\"22\" fill=\"url(#bg)\"/><rect x=\"8\" y=\"8\" width=\"404\" height=\"244\" rx=\"16\" fill=\"none\" stroke=\"url(#foil)\" stroke-width=\"2\"/><circle cx=\"366\" cy=\"48\" r=\"56\" fill=\"#22D3EE\" fill-opacity=\"0.14\"/><circle cx=\"52\" cy=\"222\" r=\"46\" fill=\"#FFFFFF\" fill-opacity=\"0.06\"/><text x=\"24\" y=\"34\" fill=\"#E2E8F0\" font-family=\"monospace\" font-size=\"11\" font-weight=\"700\" letter-spacing=\"1.6\">STOCKCLUB // BASE B20</text><rect x=\"256\" y=\"18\" width=\"140\" height=\"22\" rx=\"11\" fill=\"#0B1120\" fill-opacity=\"0.58\" stroke=\"#22D3EE\" stroke-opacity=\"0.7\"/><text x=\"326\" y=\"33\" text-anchor=\"middle\" fill=\"#22D3EE\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\">ORBIT CLUB</text><text x=\"24\" y=\"88\" fill=\"#FFFFFF\" font-family=\"sans-serif\" font-size=\"34\" font-weight=\"800\">$SPCXc</text><text x=\"24\" y=\"122\" fill=\"#22D3EE\" font-family=\"monospace\" font-size=\"22\" font-weight=\"700\">5.0000 shares</text><text x=\"24\" y=\"142\" fill=\"#CBD5E1\" font-family=\"monospace\" font-size=\"11\">LIVE B20 MULTIPLIER: 1.0000x</text><rect x=\"24\" y=\"158\" width=\"372\" height=\"44\" rx=\"10\" fill=\"#090D1F\" fill-opacity=\"0.52\" stroke=\"#FFFFFF\" stroke-opacity=\"0.14\"/><text x=\"36\" y=\"185\" fill=\"#F8FAFC\" font-family=\"sans-serif\" font-size=\"13\">&quot;Next stop Mars on Base!&quot;</text><rect x=\"24\" y=\"216\" width=\"248\" height=\"24\" rx=\"12\" fill=\"#090D1F\" fill-opacity=\"0.65\" stroke=\"#34D399\" stroke-opacity=\"0.75\"/><circle cx=\"40\" cy=\"228\" r=\"4.5\" fill=\"#34D399\"/><text x=\"52\" y=\"232\" fill=\"#34D399\" font-family=\"monospace\" font-size=\"10\" font-weight=\"700\">ACTIVE GIFT - REDEEMABLE</text><text x=\"396\" y=\"232\" text-anchor=\"end\" fill=\"#E2E8F0\" font-family=\"monospace\" font-size=\"12\" font-weight=\"700\">#2</text></svg>"
+    },
+    {
+      "tokenId": 3,
+      "symbol": "SNDKc",
+      "status": "REDEEMED_SOULBOUND_STUB",
+      "uri": "data:application/json;base64,eyJuYW1lIjoiU3RvY2tDbHViIEdpZnQgIzMgKCRTTkRLYykiLCJkZXNjcmlwdGlvbiI6IjEwMCUgb24tY2hhaW4gZHluYW1pYyBCMjAgU3RvY2sgR2lmdCBDYXJkIG9uIEJhc2UgU2Vwb2xpYS4gTGl2ZSBlY29ub21pYyBiYWxhbmNlIGF1dG8tYWRqdXN0cyB3aXRoIGNvcnBvcmF0ZS1hY3Rpb24gbXVsdGlwbGllcnMuIiwiaW1hZ2UiOiJkYXRhOmltYWdlL3N2Zyt4bWw7YmFzZTY0LFBITjJaeUI0Yld4dWN6MGlhSFIwY0RvdkwzZDNkeTUzTXk1dmNtY3ZNakF3TUM5emRtY2lJSFpwWlhkQ2IzZzlJakFnTUNBME1qQWdNall3SWlCM2FXUjBhRDBpTkRJd0lpQm9aV2xuYUhROUlqSTJNQ0krUEdSbFpuTStQR3hwYm1WaGNrZHlZV1JwWlc1MElHbGtQU0ppWnlJZ2VERTlJakFsSWlCNU1UMGlNQ1VpSUhneVBTSXhNREFsSWlCNU1qMGlNVEF3SlNJK1BITjBiM0FnYjJabWMyVjBQU0l3SlNJZ2MzUnZjQzFqYjJ4dmNqMGlJekZETURreVJpSXZQanh6ZEc5d0lHOW1abk5sZEQwaU5UVWxJaUJ6ZEc5d0xXTnZiRzl5UFNJalFUSXhRMEZHSWk4K1BITjBiM0FnYjJabWMyVjBQU0l4TURBbElpQnpkRzl3TFdOdmJHOXlQU0lqUmprM016RTJJaTgrUEM5c2FXNWxZWEpIY21Ga2FXVnVkRDQ4YkdsdVpXRnlSM0poWkdsbGJuUWdhV1E5SW1admFXd2lJSGd4UFNJd0pTSWdlVEU5SWpBbElpQjRNajBpTVRBd0pTSWdlVEk5SWpBbElqNDhjM1J2Y0NCdlptWnpaWFE5SWpBbElpQnpkRzl3TFdOdmJHOXlQU0lqUmtSRk1EUTNJaUJ6ZEc5d0xXOXdZV05wZEhrOUlqQXVNelVpTHo0OGMzUnZjQ0J2Wm1aelpYUTlJalV3SlNJZ2MzUnZjQzFqYjJ4dmNqMGlJMFpHUmtaR1JpSWdjM1J2Y0MxdmNHRmphWFI1UFNJd0xqRXlJaTgrUEhOMGIzQWdiMlptYzJWMFBTSXhNREFsSWlCemRHOXdMV052Ykc5eVBTSWpSa1JGTURRM0lpQnpkRzl3TFc5d1lXTnBkSGs5SWpBdU5EVWlMejQ4TDJ4cGJtVmhja2R5WVdScFpXNTBQand2WkdWbWN6NDhjbVZqZENCM2FXUjBhRDBpTkRJd0lpQm9aV2xuYUhROUlqSTJNQ0lnY25nOUlqSXlJaUJtYVd4c1BTSjFjbXdvSTJKbktTSXZQanh5WldOMElIZzlJamdpSUhrOUlqZ2lJSGRwWkhSb1BTSTBNRFFpSUdobGFXZG9kRDBpTWpRMElpQnllRDBpTVRZaUlHWnBiR3c5SW01dmJtVWlJSE4wY205clpUMGlkWEpzS0NObWIybHNLU0lnYzNSeWIydGxMWGRwWkhSb1BTSXlJaTgrUEdOcGNtTnNaU0JqZUQwaU16WTJJaUJqZVQwaU5EZ2lJSEk5SWpVMklpQm1hV3hzUFNJalJrUkZNRFEzSWlCbWFXeHNMVzl3WVdOcGRIazlJakF1TVRRaUx6NDhZMmx5WTJ4bElHTjRQU0kxTWlJZ1kzazlJakl5TWlJZ2NqMGlORFlpSUdacGJHdzlJaU5HUmtaR1JrWWlJR1pwYkd3dGIzQmhZMmwwZVQwaU1DNHdOaUl2UGp4MFpYaDBJSGc5SWpJMElpQjVQU0l6TkNJZ1ptbHNiRDBpSTBVeVJUaEdNQ0lnWm05dWRDMW1ZVzFwYkhrOUltMXZibTl6Y0dGalpTSWdabTl1ZEMxemFYcGxQU0l4TVNJZ1ptOXVkQzEzWldsbmFIUTlJamN3TUNJZ2JHVjBkR1Z5TFhOd1lXTnBibWM5SWpFdU5pSStVMVJQUTB0RFRGVkNJQzh2SUVKQlUwVWdRakl3UEM5MFpYaDBQanh5WldOMElIZzlJakkxTmlJZ2VUMGlNVGdpSUhkcFpIUm9QU0l4TkRBaUlHaGxhV2RvZEQwaU1qSWlJSEo0UFNJeE1TSWdabWxzYkQwaUl6QkNNVEV5TUNJZ1ptbHNiQzF2Y0dGamFYUjVQU0l3TGpVNElpQnpkSEp2YTJVOUlpTkdSRVV3TkRjaUlITjBjbTlyWlMxdmNHRmphWFI1UFNJd0xqY2lMejQ4ZEdWNGRDQjRQU0l6TWpZaUlIazlJak16SWlCMFpYaDBMV0Z1WTJodmNqMGliV2xrWkd4bElpQm1hV3hzUFNJalJrUkZNRFEzSWlCbWIyNTBMV1poYldsc2VUMGljMkZ1Y3kxelpYSnBaaUlnWm05dWRDMXphWHBsUFNJeE1DSWdabTl1ZEMxM1pXbG5hSFE5SWpjd01DSStVMUJNU1ZRZ1UxVlNWa2xXVDFJOEwzUmxlSFErUEhSbGVIUWdlRDBpTWpRaUlIazlJamc0SWlCbWFXeHNQU0lqUmtaR1JrWkdJaUJtYjI1MExXWmhiV2xzZVQwaWMyRnVjeTF6WlhKcFppSWdabTl1ZEMxemFYcGxQU0l6TkNJZ1ptOXVkQzEzWldsbmFIUTlJamd3TUNJK0pGTk9SRXRqUEM5MFpYaDBQangwWlhoMElIZzlJakkwSWlCNVBTSXhNaklpSUdacGJHdzlJaU5HUkVVd05EY2lJR1p2Ym5RdFptRnRhV3g1UFNKdGIyNXZjM0JoWTJVaUlHWnZiblF0YzJsNlpUMGlNaklpSUdadmJuUXRkMlZwWjJoMFBTSTNNREFpUGpJd0xqQXdNREFnYzJoaGNtVnpQQzkwWlhoMFBqeDBaWGgwSUhnOUlqSTBJaUI1UFNJeE5ESWlJR1pwYkd3OUlpTkRRa1ExUlRFaUlHWnZiblF0Wm1GdGFXeDVQU0p0YjI1dmMzQmhZMlVpSUdadmJuUXRjMmw2WlQwaU1URWlQa3hKVmtVZ1FqSXdJRTFWVEZSSlVFeEpSVkk2SURndU1EQXdNSGc4TDNSbGVIUStQSEpsWTNRZ2VEMGlNalFpSUhrOUlqRTFPQ0lnZDJsa2RHZzlJak0zTWlJZ2FHVnBaMmgwUFNJME5DSWdjbmc5SWpFd0lpQm1hV3hzUFNJak1Ea3dSREZHSWlCbWFXeHNMVzl3WVdOcGRIazlJakF1TlRJaUlITjBjbTlyWlQwaUkwWkdSa1pHUmlJZ2MzUnliMnRsTFc5d1lXTnBkSGs5SWpBdU1UUWlMejQ4ZEdWNGRDQjRQU0l6TmlJZ2VUMGlNVGcxSWlCbWFXeHNQU0lqUmpoR1FVWkRJaUJtYjI1MExXWmhiV2xzZVQwaWMyRnVjeTF6WlhKcFppSWdabTl1ZEMxemFYcGxQU0l4TXlJK0puRjFiM1E3T0hnZ1UzQnNhWFFnVTNWeWRtbDJiM0lnVTNSMVlpRW1jWFZ2ZERzOEwzUmxlSFErUEhKbFkzUWdlRDBpTWpRaUlIazlJakl4TmlJZ2QybGtkR2c5SWpJME9DSWdhR1ZwWjJoMFBTSXlOQ0lnY25nOUlqRXlJaUJtYVd4c1BTSWpNRGt3UkRGR0lpQm1hV3hzTFc5d1lXTnBkSGs5SWpBdU5qVWlJSE4wY205clpUMGlJMFpDUWtZeU5DSWdjM1J5YjJ0bExXOXdZV05wZEhrOUlqQXVOelVpTHo0OFkybHlZMnhsSUdONFBTSTBNQ0lnWTNrOUlqSXlPQ0lnY2owaU5DNDFJaUJtYVd4c1BTSWpSa0pDUmpJMElpOCtQSFJsZUhRZ2VEMGlOVElpSUhrOUlqSXpNaUlnWm1sc2JEMGlJMFpDUWtZeU5DSWdabTl1ZEMxbVlXMXBiSGs5SW0xdmJtOXpjR0ZqWlNJZ1ptOXVkQzF6YVhwbFBTSXhNQ0lnWm05dWRDMTNaV2xuYUhROUlqY3dNQ0krVWtWRVJVVk5SVVFnTFNCVFQxVk1RazlWVGtRZ1UxUlZRand2ZEdWNGRENDhkR1Y0ZENCNFBTSXpPVFlpSUhrOUlqSXpNaUlnZEdWNGRDMWhibU5vYjNJOUltVnVaQ0lnWm1sc2JEMGlJMFV5UlRoR01DSWdabTl1ZEMxbVlXMXBiSGs5SW0xdmJtOXpjR0ZqWlNJZ1ptOXVkQzF6YVhwbFBTSXhNaUlnWm05dWRDMTNaV2xuYUhROUlqY3dNQ0krSXpNOEwzUmxlSFErUEM5emRtYysiLCJhdHRyaWJ1dGVzIjpbeyJ0cmFpdF90eXBlIjoiVGlja2VyIiwidmFsdWUiOiJTTkRLYyJ9LHsidHJhaXRfdHlwZSI6IkVkaXRpb24iLCJ2YWx1ZSI6IlNQTElUIFNVUlZJVk9SIn0seyJ0cmFpdF90eXBlIjoiU3RhdHVzIiwidmFsdWUiOiJSZWRlZW1lZCBTb3VsYm91bmQgU3R1YiJ9LHsidHJhaXRfdHlwZSI6IkVmZmVjdGl2ZSBCMjAgU2hhcmVzIiwidmFsdWUiOiIyMC4wMDAwIn0seyJ0cmFpdF90eXBlIjoiUmF3IFVuaXRzIiwidmFsdWUiOiIyLjUwMDAifSx7InRyYWl0X3R5cGUiOiJMaXZlIE11bHRpcGxpZXIiLCJ2YWx1ZSI6IjguMDAwMHgifV19",
+      "metadata": {
+        "name": "StockClub Gift #3 ($SNDKc)",
+        "description": "100% on-chain dynamic B20 Stock Gift Card on Base Sepolia. Live economic balance auto-adjusts with corporate-action multipliers.",
+        "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MjAgMjYwIiB3aWR0aD0iNDIwIiBoZWlnaHQ9IjI2MCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiZyIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzFDMDkyRiIvPjxzdG9wIG9mZnNldD0iNTUlIiBzdG9wLWNvbG9yPSIjQTIxQ0FGIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjRjk3MzE2Ii8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImZvaWwiIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjAlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjRkRFMDQ3IiBzdG9wLW9wYWNpdHk9IjAuMzUiLz48c3RvcCBvZmZzZXQ9IjUwJSIgc3RvcC1jb2xvcj0iI0ZGRkZGRiIgc3RvcC1vcGFjaXR5PSIwLjEyIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjRkRFMDQ3IiBzdG9wLW9wYWNpdHk9IjAuNDUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNDIwIiBoZWlnaHQ9IjI2MCIgcng9IjIyIiBmaWxsPSJ1cmwoI2JnKSIvPjxyZWN0IHg9IjgiIHk9IjgiIHdpZHRoPSI0MDQiIGhlaWdodD0iMjQ0IiByeD0iMTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNmb2lsKSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMzY2IiBjeT0iNDgiIHI9IjU2IiBmaWxsPSIjRkRFMDQ3IiBmaWxsLW9wYWNpdHk9IjAuMTQiLz48Y2lyY2xlIGN4PSI1MiIgY3k9IjIyMiIgcj0iNDYiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMC4wNiIvPjx0ZXh0IHg9IjI0IiB5PSIzNCIgZmlsbD0iI0UyRThGMCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgbGV0dGVyLXNwYWNpbmc9IjEuNiI+U1RPQ0tDTFVCIC8vIEJBU0UgQjIwPC90ZXh0PjxyZWN0IHg9IjI1NiIgeT0iMTgiIHdpZHRoPSIxNDAiIGhlaWdodD0iMjIiIHJ4PSIxMSIgZmlsbD0iIzBCMTEyMCIgZmlsbC1vcGFjaXR5PSIwLjU4IiBzdHJva2U9IiNGREUwNDciIHN0cm9rZS1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSIzMjYiIHk9IjMzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjRkRFMDQ3IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjcwMCI+U1BMSVQgU1VSVklWT1I8L3RleHQ+PHRleHQgeD0iMjQiIHk9Ijg4IiBmaWxsPSIjRkZGRkZGIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIzNCIgZm9udC13ZWlnaHQ9IjgwMCI+JFNOREtjPC90ZXh0Pjx0ZXh0IHg9IjI0IiB5PSIxMjIiIGZpbGw9IiNGREUwNDciIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMjIiIGZvbnQtd2VpZ2h0PSI3MDAiPjIwLjAwMDAgc2hhcmVzPC90ZXh0Pjx0ZXh0IHg9IjI0IiB5PSIxNDIiIGZpbGw9IiNDQkQ1RTEiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEiPkxJVkUgQjIwIE1VTFRJUExJRVI6IDguMDAwMHg8L3RleHQ+PHJlY3QgeD0iMjQiIHk9IjE1OCIgd2lkdGg9IjM3MiIgaGVpZ2h0PSI0NCIgcng9IjEwIiBmaWxsPSIjMDkwRDFGIiBmaWxsLW9wYWNpdHk9IjAuNTIiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLW9wYWNpdHk9IjAuMTQiLz48dGV4dCB4PSIzNiIgeT0iMTg1IiBmaWxsPSIjRjhGQUZDIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyI+JnF1b3Q7OHggU3BsaXQgU3Vydml2b3IgU3R1YiEmcXVvdDs8L3RleHQ+PHJlY3QgeD0iMjQiIHk9IjIxNiIgd2lkdGg9IjI0OCIgaGVpZ2h0PSIyNCIgcng9IjEyIiBmaWxsPSIjMDkwRDFGIiBmaWxsLW9wYWNpdHk9IjAuNjUiIHN0cm9rZT0iI0ZCQkYyNCIgc3Ryb2tlLW9wYWNpdHk9IjAuNzUiLz48Y2lyY2xlIGN4PSI0MCIgY3k9IjIyOCIgcj0iNC41IiBmaWxsPSIjRkJCRjI0Ii8+PHRleHQgeD0iNTIiIHk9IjIzMiIgZmlsbD0iI0ZCQkYyNCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9IjcwMCI+UkVERUVNRUQgLSBTT1VMQk9VTkQgU1RVQjwvdGV4dD48dGV4dCB4PSIzOTYiIHk9IjIzMiIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iI0UyRThGMCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9IjcwMCI+IzM8L3RleHQ+PC9zdmc+",
+        "attributes": [
+          {
+            "trait_type": "Ticker",
+            "value": "SNDKc"
+          },
+          {
+            "trait_type": "Edition",
+            "value": "SPLIT SURVIVOR"
+          },
+          {
+            "trait_type": "Status",
+            "value": "Redeemed Soulbound Stub"
+          },
+          {
+            "trait_type": "Effective B20 Shares",
+            "value": "20.0000"
+          },
+          {
+            "trait_type": "Raw Units",
+            "value": "2.5000"
+          },
+          {
+            "trait_type": "Live Multiplier",
+            "value": "8.0000x"
+          }
+        ]
+      },
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"420\" height=\"260\"><defs><linearGradient id=\"bg\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#1C092F\"/><stop offset=\"55%\" stop-color=\"#A21CAF\"/><stop offset=\"100%\" stop-color=\"#F97316\"/></linearGradient><linearGradient id=\"foil\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" stop-color=\"#FDE047\" stop-opacity=\"0.35\"/><stop offset=\"50%\" stop-color=\"#FFFFFF\" stop-opacity=\"0.12\"/><stop offset=\"100%\" stop-color=\"#FDE047\" stop-opacity=\"0.45\"/></linearGradient></defs><rect width=\"420\" height=\"260\" rx=\"22\" fill=\"url(#bg)\"/><rect x=\"8\" y=\"8\" width=\"404\" height=\"244\" rx=\"16\" fill=\"none\" stroke=\"url(#foil)\" stroke-width=\"2\"/><circle cx=\"366\" cy=\"48\" r=\"56\" fill=\"#FDE047\" fill-opacity=\"0.14\"/><circle cx=\"52\" cy=\"222\" r=\"46\" fill=\"#FFFFFF\" fill-opacity=\"0.06\"/><text x=\"24\" y=\"34\" fill=\"#E2E8F0\" font-family=\"monospace\" font-size=\"11\" font-weight=\"700\" letter-spacing=\"1.6\">STOCKCLUB // BASE B20</text><rect x=\"256\" y=\"18\" width=\"140\" height=\"22\" rx=\"11\" fill=\"#0B1120\" fill-opacity=\"0.58\" stroke=\"#FDE047\" stroke-opacity=\"0.7\"/><text x=\"326\" y=\"33\" text-anchor=\"middle\" fill=\"#FDE047\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"700\">SPLIT SURVIVOR</text><text x=\"24\" y=\"88\" fill=\"#FFFFFF\" font-family=\"sans-serif\" font-size=\"34\" font-weight=\"800\">$SNDKc</text><text x=\"24\" y=\"122\" fill=\"#FDE047\" font-family=\"monospace\" font-size=\"22\" font-weight=\"700\">20.0000 shares</text><text x=\"24\" y=\"142\" fill=\"#CBD5E1\" font-family=\"monospace\" font-size=\"11\">LIVE B20 MULTIPLIER: 8.0000x</text><rect x=\"24\" y=\"158\" width=\"372\" height=\"44\" rx=\"10\" fill=\"#090D1F\" fill-opacity=\"0.52\" stroke=\"#FFFFFF\" stroke-opacity=\"0.14\"/><text x=\"36\" y=\"185\" fill=\"#F8FAFC\" font-family=\"sans-serif\" font-size=\"13\">&quot;8x Split Survivor Stub!&quot;</text><rect x=\"24\" y=\"216\" width=\"248\" height=\"24\" rx=\"12\" fill=\"#090D1F\" fill-opacity=\"0.65\" stroke=\"#FBBF24\" stroke-opacity=\"0.75\"/><circle cx=\"40\" cy=\"228\" r=\"4.5\" fill=\"#FBBF24\"/><text x=\"52\" y=\"232\" fill=\"#FBBF24\" font-family=\"monospace\" font-size=\"10\" font-weight=\"700\">REDEEMED - SOULBOUND STUB</text><text x=\"396\" y=\"232\" text-anchor=\"end\" fill=\"#E2E8F0\" font-family=\"monospace\" font-size=\"12\" font-weight=\"700\">#3</text></svg>"
+    }
+  ],
+  "liveClubLeaderboard": [
+    {
+      "clubId": 1,
+      "symbol": "ANTc",
+      "name": "$ANTc AI Pioneers",
+      "tagline": "Frontier AI believers on Base",
+      "equityAddress": "0x4ac24bf28b6c2311e94356ada295a91b5efba1c4",
+      "navUsd": 48.32,
+      "multiplier": 2,
+      "effectiveMarketTvlUsd": 3865.6,
+      "lockedGiftUsd": 966.4,
+      "giftCardsMinted": 1,
+      "memberCount": 1,
+      "perksClaimed": 2,
+      "bullishPower": 6217,
+      "neutralPower": 0,
+      "bearishPower": 0
+    },
+    {
+      "clubId": 2,
+      "symbol": "NVDAc",
+      "name": "$NVDAc Compute Cartel",
+      "tagline": "GPU supercycle & dividend club",
+      "equityAddress": "0x68c8e7446b9cef15ea2c594248a0ef8cc466ed87",
+      "navUsd": 149.66,
+      "multiplier": 1.0005379395763694,
+      "effectiveMarketTvlUsd": 2994.81,
+      "lockedGiftUsd": 0,
+      "giftCardsMinted": 0,
+      "memberCount": 0,
+      "perksClaimed": 0,
+      "bullishPower": 0,
+      "neutralPower": 0,
+      "bearishPower": 0
+    },
+    {
+      "clubId": 3,
+      "symbol": "SPCXc",
+      "name": "$SPCXc Orbit Club",
+      "tagline": "Starship & Mars mission holders",
+      "equityAddress": "0xccf656c7ad3d7ea6d95a0d0d4f71b7de6cca1590",
+      "navUsd": 132.03,
+      "multiplier": 1,
+      "effectiveMarketTvlUsd": 3300.75,
+      "lockedGiftUsd": 660.15,
+      "giftCardsMinted": 1,
+      "memberCount": 1,
+      "perksClaimed": 0,
+      "bullishPower": 5745,
+      "neutralPower": 0,
+      "bearishPower": 0
+    },
+    {
+      "clubId": 4,
+      "symbol": "SNDKc",
+      "name": "$SNDKc 8x Split Survivors",
+      "tagline": "8:1 split-proof B20 veterans",
+      "equityAddress": "0x989d525c5a364523468b7732b83a971dfe0cd9d4",
+      "navUsd": 91.76,
+      "multiplier": 8,
+      "effectiveMarketTvlUsd": 3670.4,
+      "lockedGiftUsd": 0,
+      "giftCardsMinted": 1,
+      "memberCount": 0,
+      "perksClaimed": 0,
+      "bullishPower": 0,
+      "neutralPower": 0,
+      "bearishPower": 0
+    }
+  ],
+  "transactions": [
+    {
+      "step": 1,
+      "type": "CREATE",
+      "label": "Deploy ClubPolicyGate",
+      "to": "0xe01fb41bc604cf17d79335818ee2f03024cb5de0",
+      "hash": "0xcbba1460f8c0b187563a6eb503c2f00704960f72ae3c3af0f99513989a94fe54",
+      "blockNumber": 65639909,
+      "gasUsed": "396907",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0xcbba1460f8c0b187563a6eb503c2f00704960f72ae3c3af0f99513989a94fe54"
+    },
+    {
+      "step": 2,
+      "type": "CREATE",
+      "label": "Deploy B20ClubEquity (ANTc)",
+      "to": "0x4ac24bf28b6c2311e94356ada295a91b5efba1c4",
+      "hash": "0x39ac5a22871743251ce28e23e036b8d541aff5fb2a651885d33f855475988920",
+      "blockNumber": 65639916,
+      "gasUsed": "633650",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0x39ac5a22871743251ce28e23e036b8d541aff5fb2a651885d33f855475988920"
+    },
+    {
+      "step": 3,
+      "type": "CREATE",
+      "label": "Deploy B20ClubEquity (NVDAc)",
+      "to": "0x68c8e7446b9cef15ea2c594248a0ef8cc466ed87",
+      "hash": "0x4ec9f76dede84a82192732de8073a875a9800a74dcd906165a85fc1d67aee135",
+      "blockNumber": 65639922,
+      "gasUsed": "655988",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0x4ec9f76dede84a82192732de8073a875a9800a74dcd906165a85fc1d67aee135"
+    },
+    {
+      "step": 4,
+      "type": "CREATE",
+      "label": "Deploy B20ClubEquity (SPCXc)",
+      "to": "0xccf656c7ad3d7ea6d95a0d0d4f71b7de6cca1590",
+      "hash": "0xb29260902d39078d98c7310ece5bdb888c59f35a304a7b06383e5bc63c59fa3f",
+      "blockNumber": 65639928,
+      "gasUsed": "633566",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0xb29260902d39078d98c7310ece5bdb888c59f35a304a7b06383e5bc63c59fa3f"
+    },
+    {
+      "step": 5,
+      "type": "CREATE",
+      "label": "Deploy B20ClubEquity (SNDKc)",
+      "to": "0x989d525c5a364523468b7732b83a971dfe0cd9d4",
+      "hash": "0x87ce8fb42480c0366d0516f988faa7053279f6700df66029005bb30a5ead69ad",
+      "blockNumber": 65639934,
+      "gasUsed": "678350",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0x87ce8fb42480c0366d0516f988faa7053279f6700df66029005bb30a5ead69ad"
+    },
+    {
+      "step": 6,
+      "type": "CREATE",
+      "label": "Deploy StockGiftCardNFT",
+      "to": "0x26c234c34282d1247e035eef476be32e5c686855",
+      "hash": "0x3fb29f834f7313c3f3b17b3e0753becc882a824bc5006df4efc6be681e1c365a",
+      "blockNumber": 65639941,
+      "gasUsed": "3297312",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0x3fb29f834f7313c3f3b17b3e0753becc882a824bc5006df4efc6be681e1c365a"
+    },
+    {
+      "step": 7,
+      "type": "CREATE",
+      "label": "Deploy ConvictionClubHub",
+      "to": "0x0ec06d3884f39f24e63fb8126a7e993a79fbff38",
+      "hash": "0x550fd11a7b8bf062fcbaf60cc25bace52194407ac9c2f9eef59de5d2725ce305",
+      "blockNumber": 65639947,
+      "gasUsed": "1877471",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0x550fd11a7b8bf062fcbaf60cc25bace52194407ac9c2f9eef59de5d2725ce305"
+    },
+    {
+      "step": 8,
+      "type": "CALL",
+      "label": "ClubPolicyGate.attestMember(address,bytes2)",
+      "to": "0xe01fb41bc604cf17d79335818ee2f03024cb5de0",
+      "hash": "0xfaf65c490e6849d96f720c1dbe05b96bf6a0c3dc990513e84ba6d5bb3284015b",
+      "blockNumber": 65639953,
+      "gasUsed": "72289",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0xfaf65c490e6849d96f720c1dbe05b96bf6a0c3dc990513e84ba6d5bb3284015b"
+    },
+    {
+      "step": 9,
+      "type": "CALL",
+      "label": "ClubPolicyGate.flagUsAddress(address)",
+      "to": "0xe01fb41bc604cf17d79335818ee2f03024cb5de0",
+      "hash": "0x12777d7fea5d12a169e6148d4499ab094706afab41b66a0c4c7ad8f1a125598c",
+      "blockNumber": 65639959,
+      "gasUsed": "71379",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0x12777d7fea5d12a169e6148d4499ab094706afab41b66a0c4c7ad8f1a125598c"
+    },
+    {
+      "step": 10,
+      "type": "CALL",
+      "label": "ConvictionClubHub.registerClub(address,string,string,uint256)",
+      "to": "0x0ec06d3884f39f24e63fb8126a7e993a79fbff38",
+      "hash": "0xb5e537954037e3aa87894d5bbd3f84427fd7ce3a75128bd7ec3f31b52929e514",
+      "blockNumber": 65639965,
+      "gasUsed": "196558",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0xb5e537954037e3aa87894d5bbd3f84427fd7ce3a75128bd7ec3f31b52929e514"
+    },
+    {
+      "step": 11,
+      "type": "CALL",
+      "label": "ConvictionClubHub.registerClub(address,string,string,uint256)",
+      "to": "0x0ec06d3884f39f24e63fb8126a7e993a79fbff38",
+      "hash": "0x2aef47b12153e0e83dcda430f9ed1d46b77237973a3f220b82768c11326320e1",
+      "blockNumber": 65639971,
+      "gasUsed": "179530",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0x2aef47b12153e0e83dcda430f9ed1d46b77237973a3f220b82768c11326320e1"
+    },
+    {
+      "step": 12,
+      "type": "CALL",
+      "label": "ConvictionClubHub.registerClub(address,string,string,uint256)",
+      "to": "0x0ec06d3884f39f24e63fb8126a7e993a79fbff38",
+      "hash": "0xe58c703fa91f48aebeb8a469a87dfbc88f937ef8ddbf36e9737e093745c03270",
+      "blockNumber": 65639977,
+      "gasUsed": "179494",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0xe58c703fa91f48aebeb8a469a87dfbc88f937ef8ddbf36e9737e093745c03270"
+    },
+    {
+      "step": 13,
+      "type": "CALL",
+      "label": "ConvictionClubHub.registerClub(address,string,string,uint256)",
+      "to": "0x0ec06d3884f39f24e63fb8126a7e993a79fbff38",
+      "hash": "0x9d34a2808016704fa6469a808722ba7dd76ab5429674ccc2fdb52c8dbf0194f5",
+      "blockNumber": 65639983,
+      "gasUsed": "179542",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0x9d34a2808016704fa6469a808722ba7dd76ab5429674ccc2fdb52c8dbf0194f5"
+    },
+    {
+      "step": 14,
+      "type": "CALL",
+      "label": "ConvictionClubHub.createPerk(uint256,string,uint8)",
+      "to": "0x0ec06d3884f39f24e63fb8126a7e993a79fbff38",
+      "hash": "0xdf0018e9901251c5121906eaf531b52bff1d517c6439946c9c397f51c7deb5d5",
+      "blockNumber": 65639989,
+      "gasUsed": "121537",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0xdf0018e9901251c5121906eaf531b52bff1d517c6439946c9c397f51c7deb5d5"
+    },
+    {
+      "step": 15,
+      "type": "CALL",
+      "label": "ConvictionClubHub.createPerk(uint256,string,uint8)",
+      "to": "0x0ec06d3884f39f24e63fb8126a7e993a79fbff38",
+      "hash": "0x5d5cd77366a1a852d70114270e8ee605c09c810cccde399f6b570fb767ec8659",
+      "blockNumber": 65639995,
+      "gasUsed": "104497",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0x5d5cd77366a1a852d70114270e8ee605c09c810cccde399f6b570fb767ec8659"
+    },
+    {
+      "step": 16,
+      "type": "CALL",
+      "label": "ConvictionClubHub.createPerk(uint256,string,uint8)",
+      "to": "0x0ec06d3884f39f24e63fb8126a7e993a79fbff38",
+      "hash": "0xdf04154806f61ac253f3cbe43c5d200763b120aab8afe5aae525ca7106f1f352",
+      "blockNumber": 65640001,
+      "gasUsed": "104485",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0xdf04154806f61ac253f3cbe43c5d200763b120aab8afe5aae525ca7106f1f352"
+    },
+    {
+      "step": 17,
+      "type": "CALL",
+      "label": "ConvictionClubHub.createPerk(uint256,string,uint8)",
+      "to": "0x0ec06d3884f39f24e63fb8126a7e993a79fbff38",
+      "hash": "0x8201d0445263c0d787f1f40eaa1a3ca1e481c3db020f4b8cad5500c12246679d",
+      "blockNumber": 65640007,
+      "gasUsed": "121525",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0x8201d0445263c0d787f1f40eaa1a3ca1e481c3db020f4b8cad5500c12246679d"
+    },
+    {
+      "step": 18,
+      "type": "CALL",
+      "label": "B20ClubEquity.mint(address,uint256)",
+      "to": "0x4ac24bf28b6c2311e94356ada295a91b5efba1c4",
+      "hash": "0x158944504a12e25971087b750e3a8434b86825ebd143b0018cbcbdac2f6a5b5a",
+      "blockNumber": 65640013,
+      "gasUsed": "70315",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0x158944504a12e25971087b750e3a8434b86825ebd143b0018cbcbdac2f6a5b5a"
+    },
+    {
+      "step": 19,
+      "type": "CALL",
+      "label": "B20ClubEquity.mint(address,uint256)",
+      "to": "0x68c8e7446b9cef15ea2c594248a0ef8cc466ed87",
+      "hash": "0xb2dd9a018d6c6a6ddc5edb2b261a2b34c5f7e52d025947fb49f11f3037b76a7f",
+      "blockNumber": 65640020,
+      "gasUsed": "70315",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0xb2dd9a018d6c6a6ddc5edb2b261a2b34c5f7e52d025947fb49f11f3037b76a7f"
+    },
+    {
+      "step": 20,
+      "type": "CALL",
+      "label": "B20ClubEquity.mint(address,uint256)",
+      "to": "0xccf656c7ad3d7ea6d95a0d0d4f71b7de6cca1590",
+      "hash": "0xe7b7faa128f5fdf52e68f34bebe277b2cc310acd2e11330fa1d69cdcf2cf0022",
+      "blockNumber": 65640026,
+      "gasUsed": "70315",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0xe7b7faa128f5fdf52e68f34bebe277b2cc310acd2e11330fa1d69cdcf2cf0022"
+    },
+    {
+      "step": 21,
+      "type": "CALL",
+      "label": "B20ClubEquity.mint(address,uint256)",
+      "to": "0x989d525c5a364523468b7732b83a971dfe0cd9d4",
+      "hash": "0x07364b870125742d84d8eec7b32c66fd933f61e1eeb51976e72acb84a9dc0855",
+      "blockNumber": 65640033,
+      "gasUsed": "70315",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0x07364b870125742d84d8eec7b32c66fd933f61e1eeb51976e72acb84a9dc0855"
+    },
+    {
+      "step": 22,
+      "type": "CALL",
+      "label": "B20ClubEquity.approve(address,uint256)",
+      "to": "0x4ac24bf28b6c2311e94356ada295a91b5efba1c4",
+      "hash": "0xa750d40fdeab09fd05a091e5983d9bbc431780fc3fa6595e02deb2d02847c624",
+      "blockNumber": 65640039,
+      "gasUsed": "45911",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0xa750d40fdeab09fd05a091e5983d9bbc431780fc3fa6595e02deb2d02847c624"
+    },
+    {
+      "step": 23,
+      "type": "CALL",
+      "label": "B20ClubEquity.approve(address,uint256)",
+      "to": "0xccf656c7ad3d7ea6d95a0d0d4f71b7de6cca1590",
+      "hash": "0xc7f0c795f1606c8be272820996f940b0fcd217f5198a5554a26fca34522acb37",
+      "blockNumber": 65640045,
+      "gasUsed": "45911",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0xc7f0c795f1606c8be272820996f940b0fcd217f5198a5554a26fca34522acb37"
+    },
+    {
+      "step": 24,
+      "type": "CALL",
+      "label": "B20ClubEquity.approve(address,uint256)",
+      "to": "0x989d525c5a364523468b7732b83a971dfe0cd9d4",
+      "hash": "0xe0e029efdb7f415d0959c6e5298a2c247580e43ec25413b3029cb928e7af2c19",
+      "blockNumber": 65640051,
+      "gasUsed": "45923",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0xe0e029efdb7f415d0959c6e5298a2c247580e43ec25413b3029cb928e7af2c19"
+    },
+    {
+      "step": 25,
+      "type": "CALL",
+      "label": "StockGiftCardNFT.mintGiftCard(address,address,uint256,uint8,string)",
+      "to": "0x26c234c34282d1247e035eef476be32e5c686855",
+      "hash": "0xde056af4b0320a8c19130924243451b4041fad0d775eda7f0e1030389f0a85f0",
+      "blockNumber": 65640058,
+      "gasUsed": "379216",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0xde056af4b0320a8c19130924243451b4041fad0d775eda7f0e1030389f0a85f0"
+    },
+    {
+      "step": 26,
+      "type": "CALL",
+      "label": "StockGiftCardNFT.mintGiftCard(address,address,uint256,uint8,string)",
+      "to": "0x26c234c34282d1247e035eef476be32e5c686855",
+      "hash": "0xed248b17d264768c0cabf5c5ef6c09cfa55c4a9533598369effc9bc7ae7c2a3a",
+      "blockNumber": 65640064,
+      "gasUsed": "361683",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0xed248b17d264768c0cabf5c5ef6c09cfa55c4a9533598369effc9bc7ae7c2a3a"
+    },
+    {
+      "step": 27,
+      "type": "CALL",
+      "label": "StockGiftCardNFT.mintGiftCard(address,address,uint256,uint8,string)",
+      "to": "0x26c234c34282d1247e035eef476be32e5c686855",
+      "hash": "0x59bcf49cda0bd03d90f59337cf09adbd3c0883e327505717cc456bfbea8adb37",
+      "blockNumber": 65640070,
+      "gasUsed": "361695",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0x59bcf49cda0bd03d90f59337cf09adbd3c0883e327505717cc456bfbea8adb37"
+    },
+    {
+      "step": 28,
+      "type": "CALL",
+      "label": "B20ClubEquity.applyMultiplier(uint256)",
+      "to": "0x4ac24bf28b6c2311e94356ada295a91b5efba1c4",
+      "hash": "0x30a442bd6252abf3b1e9baca2de0356a5154c0aafd34a76df1c89f980031d4e4",
+      "blockNumber": 65640076,
+      "gasUsed": "30339",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0x30a442bd6252abf3b1e9baca2de0356a5154c0aafd34a76df1c89f980031d4e4"
+    },
+    {
+      "step": 29,
+      "type": "CALL",
+      "label": "ConvictionClubHub.updateClubNav(uint256,uint256)",
+      "to": "0x0ec06d3884f39f24e63fb8126a7e993a79fbff38",
+      "hash": "0x1a94ccfe8e42d9d5d1df6401e2dfccb67ce7f0341ca2e0ad4aedb3c100f1d4ca",
+      "blockNumber": 65640082,
+      "gasUsed": "32615",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0x1a94ccfe8e42d9d5d1df6401e2dfccb67ce7f0341ca2e0ad4aedb3c100f1d4ca"
+    },
+    {
+      "step": 30,
+      "type": "CALL",
+      "label": "ConvictionClubHub.castConvictionVote(uint256,uint8)",
+      "to": "0x0ec06d3884f39f24e63fb8126a7e993a79fbff38",
+      "hash": "0x1436f20f05f943c52a5b6f69f1f9ee2a9679d43b328356b0eb2937dcb12e5b19",
+      "blockNumber": 65640088,
+      "gasUsed": "169595",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0x1436f20f05f943c52a5b6f69f1f9ee2a9679d43b328356b0eb2937dcb12e5b19"
+    },
+    {
+      "step": 31,
+      "type": "CALL",
+      "label": "ConvictionClubHub.castConvictionVote(uint256,uint8)",
+      "to": "0x0ec06d3884f39f24e63fb8126a7e993a79fbff38",
+      "hash": "0xdf7a4a847f758670e76f9f81d7ade2daafb8c4dbba872a00d6fb79cdb8dcb20d",
+      "blockNumber": 65640095,
+      "gasUsed": "169595",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0xdf7a4a847f758670e76f9f81d7ade2daafb8c4dbba872a00d6fb79cdb8dcb20d"
+    },
+    {
+      "step": 32,
+      "type": "CALL",
+      "label": "ConvictionClubHub.claimPerk(uint256,uint256)",
+      "to": "0x0ec06d3884f39f24e63fb8126a7e993a79fbff38",
+      "hash": "0x3a9459cfff9b99849f86e710278af912ec714d9409d45c7d4d5cbbfee9cddb8c",
+      "blockNumber": 65640101,
+      "gasUsed": "128888",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0x3a9459cfff9b99849f86e710278af912ec714d9409d45c7d4d5cbbfee9cddb8c"
+    },
+    {
+      "step": 33,
+      "type": "CALL",
+      "label": "ConvictionClubHub.claimPerk(uint256,uint256)",
+      "to": "0x0ec06d3884f39f24e63fb8126a7e993a79fbff38",
+      "hash": "0x25fcea9809026887f7f0a96530821f48c4eeb8eaa28c03039d216404631716e6",
+      "blockNumber": 65640108,
+      "gasUsed": "111800",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0x25fcea9809026887f7f0a96530821f48c4eeb8eaa28c03039d216404631716e6"
+    },
+    {
+      "step": 34,
+      "type": "CALL",
+      "label": "StockGiftCardNFT.redeemGiftCard(uint256)",
+      "to": "0x26c234c34282d1247e035eef476be32e5c686855",
+      "hash": "0xdbc421959c7d5d86232321326045491a94b85f343c10bbf6730ffb3a86028533",
+      "blockNumber": 65640114,
+      "gasUsed": "126594",
+      "status": "CONFIRMED",
+      "basescanUrl": "https://sepolia.basescan.org/tx/0xdbc421959c7d5d86232321326045491a94b85f343c10bbf6730ffb3a86028533"
+    }
+  ]
+}

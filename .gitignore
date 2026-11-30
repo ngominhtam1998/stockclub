@@ -1,0 +1,9 @@
+contracts/out/
+contracts/cache/
+contracts/broadcast/**/dry-run/
+.env
+.env.*
+*.key
+.private/
+node_modules/
+.DS_Store

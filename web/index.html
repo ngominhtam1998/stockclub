@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StockClub — Giftable B20 Stock Collectibles &amp; Holder Clubs on Base</title>
+  <meta name="description" content="100% on-chain dynamic SVG Giftable B20 Stock Cards, multiplier-fair Holder Clubs, tier-gated Perk Passes, and capped square-root Conviction Votes on Base." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+  <div class="bg-orb orb-3" aria-hidden="true"></div>
+
+  <!-- Non-US Compliance Banner -->
+  <div class="compliance-bar" role="region" aria-label="Non-US Compliance and Testnet Notice">
+    <div class="container compliance-inner">
+      <span class="pill pill-warn">NON-US TESTNET ONLY</span>
+      <p>
+        <strong>Compliance Notice:</strong> Base Mainnet (<code>8453</code>) integration is strictly read-only B20 telemetry.
+        All Gift Cards, Holder Clubs &amp; Perk Passes run on <strong>Base Sepolia (<code>84532</code>)</strong> with on-chain
+        <code>ClubPolicyGate</code> permanently blocking US addresses (<code>UsJurisdictionBlocked()</code>). Real-money trading is NOT enabled for US users. <strong>No token launch.</strong>
+      </p>
+    </div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">SC</span>
+        <span class="brand-text">
+          <strong>StockClub</strong>
+          <small>Base B20 Collectibles &amp; Clubs</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#studio">Gift Card Studio</a>
+        <a href="#clubs">Holder Clubs</a>
+        <a href="#simulator">Split Fairness</a>
+        <a href="#proof">Live Sepolia Proof</a>
+      </nav>
+      <div class="nav-actions">
+        <span class="net-chip" id="liveNetChip">Base Mainnet Feed + Sepolia Proof</span>
+        <a class="btn btn-primary btn-sm" href="#studio">Design Gift Card</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-row">
+            <span class="pill pill-base">BASE STOCKS MAXXING • TRACK 1</span>
+            <span class="pill pill-coral">100% ON-CHAIN DYNAMIC SVG</span>
+            <span class="pill pill-mint">ZERO TOKEN LAUNCH</span>
+          </div>
+          <h1>
+            Turn <span class="grad-text">Base B20 Stocks</span> into Giftable On-Chain Collectibles &amp; Split-Fair Holder Clubs.
+          </h1>
+          <p class="hero-lead">
+            Lock real B20 equities like <code>$ANTc</code>, <code>$SPCXc</code>, <code>$NVDAc</code>, and <code>$SNDKc</code> inside
+            100% on-chain SVG Gift Cards whose balances auto-update through stock splits and dividends — then unlock
+            split-proof Holder Club tiers, anti-whale square-root polls, and collectible soulbound stubs.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#studio">Launch Gift Card Studio</a>
+            <a class="btn btn-secondary" href="#proof">Inspect Live Sepolia SVG &amp; 34 TXs</a>
+          </div>
+          <div class="kpi-strip" id="heroKpis">
+            <div class="kpi-card">
+              <span class="kpi-label">Base Mainnet B20 Stocks</span>
+              <strong class="kpi-val" id="kpiTotalStocks">435</strong>
+              <small>Live Coinbase B20 catalog</small>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Live Chainlink NAV Feeds</span>
+              <strong class="kpi-val" id="kpiNavFeeds">14</strong>
+              <small>Direct Base Mainnet RPC</small>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Confirmed Sepolia TXs</span>
+              <strong class="kpi-val" id="kpiSepoliaTxs">34</strong>
+              <small>0.000071 ETH spent ($0 cost)</small>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Foundry + Node Tests</span>
+              <strong class="kpi-val">46 / 46</strong>
+              <small>256-run fuzz &amp; invariants</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Live On-Chain Showcase Card -->
+        <div class="hero-showcase">
+          <div class="showcase-header">
+            <span class="live-dot"></span>
+            <span>LIVE FROM BASE SEPOLIA <code>StockGiftCardNFT.tokenURI(1)</code></span>
+          </div>
+          <div class="holo-stage" id="heroHoloCard" data-tilt>
+            <div class="holo-glare" aria-hidden="true"></div>
+            <div class="svg-slot" id="heroLiveSvg"></div>
+          </div>
+          <div class="showcase-caption">
+            <div>
+              <strong>Card #1 auto-updated on-chain!</strong>
+              <p>Minted with <code>10.0000</code> raw <code>$ANTc</code> &rarr; live <code>2:1</code> split TX updated SVG to <code>20.0000 shares</code> at <code>2.0000x</code>.</p>
+            </div>
+            <button class="btn btn-ghost btn-sm" id="btnFetchHeroLive" type="button">Verify Live RPC</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Interactive Giftable Stock Card Studio -->
+    <section class="section" id="studio">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">IDEA 1 • GIFTABLE STOCK COLLECTIBLES</span>
+            <h2>Giftable B20 Stock Card Studio</h2>
+            <p>Pick any live Base Mainnet B20 stock, choose a collectible foil edition, write a dedication note, and preview the exact 100% on-chain SVG artwork — plus test how corporate-action splits auto-update the card!</p>
+          </div>
+          <div class="studio-badges">
+            <span class="mini-badge">Zero External IPFS</span>
+            <span class="mini-badge">Soulbound Stub on Redeem</span>
+            <span class="mini-badge">0 Wei Leak Proven</span>
+          </div>
+        </div>
+
+        <div class="studio-grid">
+          <form class="panel studio-controls" id="studioForm" onsubmit="return false;">
+            <div class="field-group">
+              <label for="studioTicker">1. Select Live Base Mainnet B20 Stock</label>
+              <select id="studioTicker" class="input"></select>
+              <div class="stock-meta-bar" id="studioStockMeta"></div>
+            </div>
+
+            <div class="field-group">
+              <div class="label-row">
+                <label for="studioAmount">2. Gift Amount (Raw B20 Tokens)</label>
+                <strong class="mono-accent" id="studioAmountDisplay">10.0000 raw</strong>
+              </div>
+              <input id="studioAmount" type="range" min="0.5" max="50" step="0.5" value="10" class="range-slider" />
+              <div class="preset-row" id="amountPresets">
+                <button type="button" class="chip" data-amt="1">1</button>
+                <button type="button" class="chip" data-amt="2.5">2.5</button>
+                <button type="button" class="chip" data-amt="5">5</button>
+                <button type="button" class="chip active" data-amt="10">10</button>
+                <button type="button" class="chip" data-amt="25">25</button>
+                <button type="button" class="chip" data-amt="50">50</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label>3. Collectible Foil Edition</label>
+              <div class="edition-grid" id="editionPicker">
+                <button type="button" class="edition-btn active" data-ed="0">
+                  <span class="ed-swatch sw-0"></span>
+                  <span>Pioneer</span>
+                </button>
+                <button type="button" class="edition-btn" data-ed="1">
+                  <span class="ed-swatch sw-1"></span>
+                  <span>Split Survivor</span>
+                </button>
+                <button type="button" class="edition-btn" data-ed="2">
+                  <span class="ed-swatch sw-2"></span>
+                  <span>Orbit Club</span>
+                </button>
+                <button type="button" class="edition-btn" data-ed="3">
+                  <span class="ed-swatch sw-3"></span>
+                  <span>Diamond Bull</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <div class="label-row">
+                <label for="studioNote">4. Custom Dedication Note (On-Chain ASCII, max 64 bytes)</label>
+                <small id="studioNoteCounter">28 / 64</small>
+              </div>
+              <input id="studioNote" type="text" maxlength="64" class="input" value="Welcome to Base AI Pioneers!" placeholder="Write a note for your friend..." />
+              <small class="field-hint" id="studioNoteError"></small>
+            </div>
+
+            <div class="field-row-2">
+              <div class="field-group">
+                <label>5. Corporate Split Preview</label>
+                <div class="seg-control" id="studioSplitToggle">
+                  <button type="button" class="seg-btn active" data-split="1">Live</button>
+                  <button type="button" class="seg-btn" data-split="2">2:1 Split</button>
+                  <button type="button" class="seg-btn" data-split="8">8:1 Split</button>
+                </div>
+              </div>
+              <div class="field-group">
+                <label>6. Lifecycle State</label>
+                <div class="seg-control" id="studioStatusToggle">
+                  <button type="button" class="seg-btn active" data-redeemed="0">Active Gift</button>
+                  <button type="button" class="seg-btn" data-redeemed="1">Redeemed Stub</button>
+                </div>
+              </div>
+            </div>
+          </form>
+
+          <div class="panel studio-preview-panel">
+            <div class="preview-top-bar">
+              <span>Holographic On-Chain Preview (hover to tilt)</span>
+              <span class="pill pill-mint" id="studioTierPill">Tier Impact: Holder</span>
+            </div>
+
+            <div class="holo-stage studio-holo" data-tilt>
+              <div class="holo-glare" aria-hidden="true"></div>
+              <div class="svg-slot" id="studioSvgSlot"></div>
+            </div>
+
+            <div class="preview-metrics" id="studioMetrics"></div>
+
+            <div class="studio-actions">
+              <button type="button" class="btn btn-primary" id="btnDownloadSvg">Download .SVG Collectible</button>
+              <button type="button" class="btn btn-secondary" id="btnCopyShareLink">Copy Shareable Gift Link</button>
+            </div>
+            <p class="copy-toast" id="shareToast" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Holder Clubs, Perks & Anti-Whale Conviction Polls -->
+    <section class="section section-alt" id="clubs">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">IDEAS 2 &amp; 3 • HOLDER CLUBS WITH REAL PERKS &amp; LOCAL-FIRST COMMUNITY</span>
+            <h2>Holder Clubs &amp; Anti-Whale Conviction Leaderboard</h2>
+            <p>Live Base Sepolia club rankings backed by <code>ConvictionClubHub.sol</code> alongside live Base Mainnet B20 community rosters and real corporate-action multiplier tickers.</p>
+          </div>
+        </div>
+
+        <!-- Live Base Sepolia 4 Clubs Leaderboard -->
+        <div class="panel mb-24">
+          <div class="panel-head">
+            <h3>Live Base Sepolia Holder Clubs (<code>ConvictionClubHub</code>)</h3>
+            <span class="pill pill-base">ON-CHAIN VERIFIED</span>
+          </div>
+          <div class="club-cards-grid" id="sepoliaClubGrid"></div>
+        </div>
+
+        <!-- Anti-Whale Capped Sqrt Conviction Poll Sandbox + Tier Perks -->
+        <div class="two-col-grid mb-24">
+          <div class="panel">
+            <div class="panel-head">
+              <h3>Anti-Whale Capped Sqrt Voting Proof</h3>
+              <span class="pill pill-coral">CAP = 25,000 POWER</span>
+            </div>
+            <p class="panel-sub">
+              Formula: <code>power = min(25000, floor(sqrt(economicUsd8 / 1e4)))</code>.
+              Test how everyday community holders defeat a single mega-whale!
+            </p>
+            <div class="sandbox-controls">
+              <div class="field-group">
+                <div class="label-row">
+                  <label for="simWhaleUsd">1 Mega-Whale Holding (Bearish)</label>
+                  <strong class="mono-coral" id="simWhaleLabel">$1,000,000</strong>
+                </div>
+                <input id="simWhaleUsd" type="range" min="10000" max="2000000" step="10000" value="1000000" class="range-slider" />
+              </div>
+              <div class="field-group">
+                <div class="label-row">
+                  <label for="simCommunityCount">Regular $100 Holders (Bullish)</label>
+                  <strong class="mono-mint" id="simCommunityLabel">30 holders ($3,000 total)</strong>
+                </div>
+                <input id="simCommunityCount" type="range" min="5" max="60" step="1" value="30" class="range-slider" />
+              </div>
+            </div>
+            <div class="tug-wrap" id="sqrtTugResult"></div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <h3>Multiplier-Fair Tier Perks (1-Claim Anti-Sybil)</h3>
+              <span class="pill pill-mint">GIFT CARDS COUNT!</span>
+            </div>
+            <p class="panel-sub">
+              Both wallet B20 balances and unredeemed <code>StockGiftCardNFT</code> holdings count continuously toward your tier with zero gap on redeem.
+            </p>
+            <div class="tier-ladder">
+              <div class="tier-row">
+                <span class="tier-tag t-observer">Observer</span>
+                <div>
+                  <strong>&lt; $100 Economic Holding</strong>
+                  <p>Browse live Base B20 clubs, gift cards, and split telemetry.</p>
+                </div>
+              </div>
+              <div class="tier-row">
+                <span class="tier-tag t-holder">Holder</span>
+                <div>
+                  <strong>&ge; $100 Economic Holding</strong>
+                  <p>Unlocks <em>AI Pioneer Digital Patch</em> &amp; <em>Orbit Club Launch Badge</em> + sqrt voting.</p>
+                </div>
+              </div>
+              <div class="tier-row">
+                <span class="tier-tag t-whale">Whale</span>
+                <div>
+                  <strong>&ge; $2,500 Economic Holding</strong>
+                  <p>Unlocks <em>Anthropic Research Roundtable</em> — preserved through 2:1 &amp; 8:1 splits!</p>
+                </div>
+              </div>
+              <div class="tier-row">
+                <span class="tier-tag t-diamond">Diamond Hands</span>
+                <div>
+                  <strong>&ge; $10,000 Economic Holding</strong>
+                  <p>Unlocks <em>Diamond Founders Summit Pass</em> &amp; collector hall of fame badge.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Base Mainnet B20 Community Roster -->
+        <div class="panel">
+          <div class="panel-head">
+            <h3>Live Base Mainnet B20 Community Ticker Feed (Read-Only Telemetry)</h3>
+            <span class="mono-dim" id="feedTimestamp">Synced from api.coinbase.com + mainnet.base.org</span>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Community Club</th>
+                  <th>Ticker</th>
+                  <th>Live Chainlink NAV</th>
+                  <th>B20 Multiplier</th>
+                  <th>Onchain Supply</th>
+                  <th>Highlight</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="mainnetFeedBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Split-Fairness Tier Simulator -->
+    <section class="section" id="simulator">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">B20 CORPORATE-ACTION PROOF</span>
+            <h2>Split-Fairness Tier Simulator</h2>
+            <p>Base B20 tokens adjust a <code>multiplier</code> on splits (like <code>$SNDKc 8.00x</code>) and dividends (like <code>$SANc 1.0106x</code>). Watch naive apps wrongly demote honest holders while <code>StockClub</code> stays 100% invariant.</p>
+          </div>
+        </div>
+
+        <div class="panel sim-panel">
+          <div class="sim-inputs">
+            <div class="field-group">
+              <label for="simTicker">Ticker</label>
+              <select id="simTicker" class="input">
+                <option value="ANTc" data-nav="96.64" data-mult="1">$ANTc (Anthropic, $96.64)</option>
+                <option value="SPCXc" data-nav="132.03" data-mult="1">$SPCXc (SpaceX, $132.03)</option>
+                <option value="NVDAc" data-nav="149.66" data-mult="1.000538">$NVDAc (NVIDIA, $149.66)</option>
+                <option value="TSLAc" data-nav="413.66" data-mult="1">$TSLAc (Tesla, $413.66)</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <div class="label-row">
+                <label for="simRawQty">Raw B20 Units Held</label>
+                <strong class="mono-accent" id="simRawDisplay">30 raw</strong>
+              </div>
+              <input id="simRawQty" type="range" min="1" max="150" step="1" value="30" class="range-slider" />
+            </div>
+            <div class="field-group">
+              <label>Corporate Split Ratio</label>
+              <div class="seg-control" id="simFactorGroup">
+                <button type="button" class="seg-btn active" data-k="2">2:1 Split</button>
+                <button type="button" class="seg-btn" data-k="4">4:1 Split</button>
+                <button type="button" class="seg-btn" data-k="8">8:1 Split (SNDKc)</button>
+                <button type="button" class="seg-btn" data-k="10">10:1 Split</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="sim-compare-grid" id="simCompareGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Live Base Sepolia Proof Explorer -->
+    <section class="section section-alt" id="proof">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">VERIFIABLE ON-CHAIN RECEIPTS • BASE SEPOLIA (84532)</span>
+            <h2>Live Base Sepolia Proof Explorer</h2>
+            <p>All 7 contracts, all 3 real on-chain SVG Gift Cards, live <code>UsJurisdictionBlocked()</code> gate revert, <code>0 wei</code> redeem verification, and all 34 confirmed Basescan transactions.</p>
+          </div>
+          <button type="button" class="btn btn-primary" id="btnLiveRpcVerify">Re-Fetch Live from sepolia.base.org</button>
+        </div>
+
+        <div class="live-rpc-banner" id="liveRpcStatus">
+          Loaded verified Base Sepolia snapshot (34 TXs, 0.00007077 ETH spent). Click <strong>Re-Fetch Live from sepolia.base.org</strong> to query <code>tokenURI(1..3)</code> and <code>ClubPolicyGate</code> straight from Base Sepolia RPC in your browser.
+        </div>
+
+        <!-- 3 Real Live On-Chain SVG Gift Cards -->
+        <div class="proof-cards-grid" id="proofSvgCards"></div>
+
+        <!-- Live Compliance & Invariance Proof Badges + Deployed Contracts -->
+        <div class="two-col-grid mb-24">
+          <div class="panel">
+            <div class="panel-head">
+              <h3>On-Chain Invariant &amp; Compliance Checks</h3>
+              <span class="pill pill-mint">ALL PASS</span>
+            </div>
+            <div class="check-list" id="proofCheckList"></div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <h3>Deployed Base Sepolia Contracts</h3>
+              <span class="pill pill-base">CHAIN 84532</span>
+            </div>
+            <div class="contract-list" id="proofContractList"></div>
+          </div>
+        </div>
+
+        <!-- All 34 Confirmed Basescan TXs -->
+        <div class="panel">
+          <div class="panel-head">
+            <h3>Confirmed Base Sepolia Transaction Log (<span id="txCountLabel">34</span> TXs)</h3>
+            <div class="tx-filter-row" id="txFilters">
+              <button type="button" class="chip active" data-filter="all">All (34)</button>
+              <button type="button" class="chip" data-filter="deploy">Deploys</button>
+              <button type="button" class="chip" data-filter="gift">Gift Cards &amp; Split</button>
+              <button type="button" class="chip" data-filter="club">Clubs, Votes &amp; Perks</button>
+            </div>
+          </div>
+          <div class="table-wrap tx-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Action</th>
+                  <th>Block</th>
+                  <th>Gas Used</th>
+                  <th>Status</th>
+                  <th>Basescan Sepolia TX</th>
+                </tr>
+              </thead>
+              <tbody id="proofTxBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>StockClub</strong> — Built for <strong>Base Builder Quest: Stocks Maxxing Season (Track 1: Meme and Community Economies)</strong>.
+        <p class="footer-note">
+          Non-US Compliance: Read-only Base Mainnet B20 telemetry + Base Sepolia testnet collectibles/clubs gated by on-chain <code>ClubPolicyGate</code>. No US real-money trading. No token launch.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/ngominhtam1998/stockclub" target="_blank" rel="noopener">GitHub Repo</a>
+        <a href="https://sepolia.basescan.org/address/0x26c234c34282d1247e035eef476be32e5c686855" target="_blank" rel="noopener">StockGiftCardNFT</a>
+        <a href="https://sepolia.basescan.org/address/0x0ec06d3884f39f24e63fb8126a7e993a79fbff38" target="_blank" rel="noopener">ConvictionClubHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" type="module"></script>
+</body>
+</html>
