@@ -6,6 +6,9 @@
 - **Track:** `Track 1 — Meme and Community Economies`
 - **Does your project have a token?:** `No`
 - **Live Demo URL:** `https://ngominhtam1998.github.io/stockclub/`
+- **90-Second 1080p Broadcast Demo Video (`1920x1080 @ 30fps`, `94.57s`, `34.83 MiB`, `-14.0 LUFS`):**
+  - **Direct MP4 (GitHub Release `v1.0.0`):** `https://github.com/ngominhtam1998/stockclub/releases/download/v1.0.0/stockclub_demo_90s.mp4`
+  - **GitHub Release Page:** `https://github.com/ngominhtam1998/stockclub/releases/tag/v1.0.0`
 - **GitHub Repository:** `https://github.com/ngominhtam1998/stockclub`
 - **Network / Compliance:** Read-only Base Mainnet (`8453`) Coinbase B20 & Chainlink NAV telemetry + Base Sepolia (`84532`) testnet execution gated by permanent on-chain Non-US `ClubPolicyGate` (`UsJurisdictionBlocked()`). Real-money trading is NOT enabled for US users.
 
@@ -46,18 +49,18 @@
 
 ---
 
-## 90-Second Demo Video Script
+## 90-Second Broadcast Demo Video (Published & Gate-3 QA Verified)
 
-- **0:00 – 0:15 | Hook & Live On-Chain SVG Card (Hero)**
-  - Open `https://ngominhtam1998.github.io/stockclub/`. Highlight the Non-US Compliance Banner and hover over the live Base Sepolia `StockGiftCardNFT.tokenURI(1)` holographic card on the right.
-  - Voiceover: *"Meet StockClub — turning Coinbase's Base B20 tokenized stocks into 100% on-chain dynamic SVG Gift Cards and split-fair Holder Clubs, with zero token launch. This card right here is rendered straight from Base Sepolia Solidity — minted with 10 `$ANTc`, and after a live 2:1 stock split transaction, its on-chain SVG automatically updated to 20.0000 shares at 2.0000x."*
-- **0:15 – 0:38 | Interactive Giftable Stock Card Studio**
-  - Scroll to **Giftable B20 Stock Card Studio**. Pick `$SPCXc` or `$SNDKc (8.00x)` from the live Base Mainnet feed, slide amount, switch foil editions (`Pioneer`, `Split Survivor`, `Orbit Club`, `Diamond Bull`), type a dedication note, toggle `2:1 Split` / `8:1 Split` and `Redeemed Stub` to show the live SVG update, and click **Download .SVG Collectible** & **Copy Shareable Gift Link**.
-  - Voiceover: *"Pick any of Base's 435 live B20 stocks, choose a holographic foil edition, add an on-chain dedication note, and watch corporate splits update the card live. When redeemed, the recipient gets exact underlying equity with 0 wei leak while the card becomes a soulbound commemorative stub."*
-- **0:38 – 0:58 | Holder Clubs, Anti-Whale Sqrt Polls & Split-Fairness Simulator**
-  - Scroll to **Holder Clubs**, show the 4 live Base Sepolia clubs (`$ANTc AI Pioneers`, `$NVDAc Compute Cartel`, `$SPCXc Orbit Club`, `$SNDKc 8x Split Survivors`). Drag the **Anti-Whale Capped Sqrt Voting** slider to show 30 regular `$100` holders outvoting a `$1,000,000` whale (`30,000 > 25,000`).
-  - Scroll to **Split-Fairness Tier Simulator**, click `8:1 Split (SNDKc)`: show StockClub preserving exact `$2,899.20` `Whale` tier while naive stock apps wrongly kick the holder down to `Holder` (`-88%`).
-- **0:58 – 1:20 | Live Base Sepolia Proof Explorer & Browser RPC Verification**
-  - Scroll to **Live Base Sepolia Proof Explorer**. Click **Re-Fetch Live from `sepolia.base.org`** — show the green banner verifying live Base Sepolia block number, live `tokenURI(1..3)` SVG cards (including Card #3 `REDEEMED - SOULBOUND STUB`), and live `ClubPolicyGate` reverting US address `0x...5555` with selector `0xda7925d6` (`UsJurisdictionBlocked()`).
-- **1:20 – 1:30 | Close & Engineering Proof**
-  - Click through to `DEPLOYMENTS.md` / Basescan TXs. Voiceover: *"34 Foundry unit, fuzz, and invariant tests passing with 0 warnings, 12 Node engine parity tests, and 34 real confirmed Base Sepolia transactions. StockClub — bringing collectible culture to Base B20 stocks."*
+- **Direct MP4 Download (GitHub Release `v1.0.0`):** https://github.com/ngominhtam1998/stockclub/releases/download/v1.0.0/stockclub_demo_90s.mp4
+- **Release Page:** https://github.com/ngominhtam1998/stockclub/releases/tag/v1.0.0
+- **Broadcast Specs:** `1920x1080 @ 30fps` (`H.264 High / yuv420p bt709`), `AAC 48kHz stereo` (`192 kbps`), `94.57s` duration, `34.83 MiB` (`< 40 MB` X native ready), `0.0000s` A/V sync delta, `-14.0 LUFS` integrated loudness, `-1.4 dBFS` true peak.
+- **Reproducible Generator:** [`demo_video/build_demo_video.py`](demo_video/build_demo_video.py) (`$0.00` local headless Chrome CDP + FREE Microsoft Edge TTS `en-US-BrianMultilingualNeural` + `faster-whisper` ASR audit + 2-pass linear FFmpeg `loudnorm`).
+- **Gate-3 QA Evidence:** [`demo_video/qa/frame0_real_encoded.jpg`](demo_video/qa/frame0_real_encoded.jpg) · [`demo_video/qa/contact_sheet.jpg`](demo_video/qa/contact_sheet.jpg) · [`demo_video/qa/qa_report.json`](demo_video/qa/qa_report.json)
+
+### Chapter Breakdown (94.6s)
+- **0:00–0:19 — `01 · B20 Gifts`:** Bright Frame 0 hook introducing StockClub (`zero token launch`, `435` live Base Mainnet B20 stocks, `14` Chainlink NAV feeds, `13` corporate-action multipliers like `SNDKc 8.00x` & `SANc 1.0106x`) + live `ngominhtam1998.github.io/stockclub/` hero and live Base Sepolia `StockGiftCardNFT.tokenURI(1)` holographic card (`$ANTc`, `20.0000 shares @ 2.0000x`).
+- **0:19–0:33 — `02 · Card Studio`:** Interactive Giftable B20 Stock Card Studio showcasing `$SPCXc` (`Orbit Club` foil, `2:1 Split` live preview -> `20.0000 shares`, zero IPFS) transitioning into `$SNDKc` (`8.00x Split Survivor` foil) unwrapped with `0 wei` leak into a `REDEEMED - SOULBOUND STUB`.
+- **0:33–0:55 — `03 · Holder Clubs`:** 4 Live Base Sepolia Holder Clubs (`$ANTc AI Pioneers`, `$NVDAc Compute Cartel`, `$SPCXc Orbit Club`, `$SNDKc 8x Split Survivors`), Anti-Whale Capped Sqrt Voting proof (`30 × $100` holders = `30,000` outvoting a `$1,000,000` whale capped at `25,000`), live Base Mainnet B20 Community Feed, and Split-Fairness Tier Simulator proving an `8:1` split keeps exact `$3,865.60` & `Whale` tier invariant (`6,217` vote power) while naive apps cut value `-88%` and demote members.
+- **0:55–1:12 — `04 · Live Sepolia`:** Live Base Sepolia Proof Explorer after clicking **Re-Fetch Live from `sepolia.base.org`** — green `LIVE RPC VERIFIED at Base Sepolia Block #65,648,974!` badge + all 3 REAL on-chain Base64 SVG `tokenURI()` cards rendered live from `StockGiftCardNFT` + `ClubPolicyGate` live `0xda7925d6` (`UsJurisdictionBlocked()`) revert proof.
+- **1:12–1:24 — `05 · Audits & TXs`:** Verified BaseScan Sepolia 34-TX ledger + `34/34` Foundry (`0` warnings, `256`-run fuzz + `1,600` stateful invariant calls, `0` reverts) & `12/12` Node BigInt parity test proof slide (`46/46 PASS`).
+- **1:24–1:35 — `06 · Launch Links`:** Closing CTA with live interactive studio URL, MIT GitHub repository, live Base Sepolia `StockGiftCardNFT` BaseScan address, and Non-US testnet compliance disclosure.
