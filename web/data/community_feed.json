@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-30T14:42:18.324Z",
+  "generatedAt": "2026-12-07T15:49:14.563Z",
   "source": {
     "network": "Base Mainnet (chainId 8453, Read-Only Telemetry)",
     "coinbaseApi": "https://api.coinbase.com/v1/tokenized-stocks",
     "navFeedsApi": "https://api.coinbase.com/v1/tokenized-stocks/nav-feeds",
-    "rpc": "https://mainnet.base.org"
+    "rpc": "https://base-rpc.publicnode.com"
   },
   "complianceNotice": "Read-only Base Mainnet B20 telemetry. All StockClub gift cards, holder clubs, and perk passes run strictly on Base Sepolia (chainId 84532) with on-chain Non-US ClubPolicyGate enforcement.",
   "stats": {
-    "totalB20Stocks": 435,
+    "totalB20Stocks": 478,
     "activeChainlinkNavFeeds": 14,
     "corporateActionAdjustedStocks": 13,
     "highestMultiplierSymbol": "SNDKc",
@@ -26,20 +26,20 @@
       "iconUrl": "https://metadata.coinbase.com/equity_icons/8ab0b05f5367f9125e4c94b1c792d6c31c784dddeb42a3fcbf93b242e8f8645d.png",
       "decimals": 8,
       "multiplier": 1,
-      "totalSupply": 14600.4195,
+      "totalSupply": 12391.9299,
       "firstMintDate": "2026-11-19T16:52:08Z",
       "adgmIsin": "AE000A4AYQY2",
       "chainlinkNav": {
         "navFeedAddress": "0xeEDc7412E991a3F2BD693eb2aC7fB0F27d4660dA",
         "decimals": 8,
-        "answerRaw": "9894999999",
-        "navUsd": 98.95,
-        "roundId": "18446744073709552625",
-        "updatedAt": 1796049616,
-        "updatedAtIso": "2026-11-30T14:40:16.000Z"
+        "answerRaw": "11804500000",
+        "navUsd": 118.045,
+        "roundId": "18446744073709553352",
+        "updatedAt": 1796658247,
+        "updatedAtIso": "2026-12-07T15:44:07.000Z"
       },
-      "perEconomicShareNavUsd": 98.95,
-      "impliedSupplyUsd": 1444711.51
+      "perEconomicShareNavUsd": 118.045,
+      "impliedSupplyUsd": 1462805.36
     },
     {
       "symbol": "SPCXc",
@@ -52,20 +52,20 @@
       "iconUrl": "https://metadata.coinbase.com/equity_icons/79fa65beabbe27c7b84a38b8f67a492793a0c203a5312c8feddc23e4b7c66b79.png",
       "decimals": 8,
       "multiplier": 1,
-      "totalSupply": 31705.213,
+      "totalSupply": 33172.1603,
       "firstMintDate": "2026-09-03T18:15:37Z",
       "adgmIsin": "AE000A4AWGW1",
       "chainlinkNav": {
         "navFeedAddress": "0x6A634B235903C4ad6376892180d6fF8612e3Fa68",
         "decimals": 8,
-        "answerRaw": "13542075000",
-        "navUsd": 135.4207,
-        "roundId": "36893488147419106318",
-        "updatedAt": 1796049637,
-        "updatedAtIso": "2026-11-30T14:40:37.000Z"
+        "answerRaw": "13090440000",
+        "navUsd": 130.9044,
+        "roundId": "36893488147419106515",
+        "updatedAt": 1796657988,
+        "updatedAtIso": "2026-12-07T15:39:48.000Z"
       },
-      "perEconomicShareNavUsd": 135.4207,
-      "impliedSupplyUsd": 4293542.14
+      "perEconomicShareNavUsd": 130.9044,
+      "impliedSupplyUsd": 4342381.75
     },
     {
       "symbol": "NVDAc",
@@ -78,20 +78,20 @@
       "iconUrl": "https://metadata.coinbase.com/equity_icons/1fee9b7a44e800d438dd9d96c3283e05784c925c2c871a48ff735950740b551a.png",
       "decimals": 8,
       "multiplier": 1.0005379395763694,
-      "totalSupply": 73235.7043,
+      "totalSupply": 81980.0004,
       "firstMintDate": "2026-08-12T12:40:59Z",
       "adgmIsin": "AE000A4AV8A0",
       "chainlinkNav": {
         "navFeedAddress": "0x04689a41629776563E6822F76f2e57D148d28513",
         "decimals": 8,
-        "answerRaw": "14832974954",
-        "navUsd": 148.3297,
-        "roundId": "36893488147419105235",
-        "updatedAt": 1796049701,
-        "updatedAtIso": "2026-11-30T14:41:41.000Z"
+        "answerRaw": "13101043780",
+        "navUsd": 131.0104,
+        "roundId": "36893488147419105502",
+        "updatedAt": 1796657751,
+        "updatedAtIso": "2026-12-07T15:35:51.000Z"
       },
-      "perEconomicShareNavUsd": 148.3297,
-      "impliedSupplyUsd": 10863030.04
+      "perEconomicShareNavUsd": 131.0104,
+      "impliedSupplyUsd": 10740232.64
     },
     {
       "symbol": "SNDKc",
@@ -104,20 +104,20 @@
       "iconUrl": "https://metadata.coinbase.com/equity_icons/495de6bc9902690826d533b9506494890f59d611d10f04231c00936f659bb0cb.png",
       "decimals": 8,
       "multiplier": 8,
-      "totalSupply": 2978.2885,
+      "totalSupply": 2562.0385,
       "firstMintDate": "2026-09-03T18:13:27Z",
       "adgmIsin": "AE000A4AWGU5",
       "chainlinkNav": {
         "navFeedAddress": "0x388b0dC46C0Fb05A74BeE0994fa5b02c6Fcca2eA",
         "decimals": 8,
-        "answerRaw": "75163540000",
-        "navUsd": 751.6354,
-        "roundId": "36893488147419109239",
-        "updatedAt": 1796049486,
-        "updatedAtIso": "2026-11-30T14:38:06.000Z"
+        "answerRaw": "73324000000",
+        "navUsd": 733.24,
+        "roundId": "36893488147419109998",
+        "updatedAt": 1796658530,
+        "updatedAtIso": "2026-12-07T15:48:50.000Z"
       },
-      "perEconomicShareNavUsd": 93.9544,
-      "impliedSupplyUsd": 2238587.1
+      "perEconomicShareNavUsd": 91.655,
+      "impliedSupplyUsd": 1878589.14
     },
     {
       "symbol": "TSLAc",
@@ -130,20 +130,20 @@
       "iconUrl": "https://metadata.coinbase.com/equity_icons/a3b67028295d0e9fa3182c867b8a9afed5ebcbd8c012de3a46e160ae5e490980.png",
       "decimals": 8,
       "multiplier": 1,
-      "totalSupply": 6331.4019,
+      "totalSupply": 6385.2907,
       "firstMintDate": "2026-09-03T18:16:27Z",
       "adgmIsin": "AE000A4AWG09",
       "chainlinkNav": {
         "navFeedAddress": "0xFaf869185383a24F8cb00e27BdA6b63B9905DCb4",
         "decimals": 8,
-        "answerRaw": "41002100000",
-        "navUsd": 410.021,
-        "roundId": "36893488147419104973",
-        "updatedAt": 1796049658,
-        "updatedAtIso": "2026-11-30T14:40:58.000Z"
+        "answerRaw": "36887000000",
+        "navUsd": 368.87,
+        "roundId": "36893488147419105119",
+        "updatedAt": 1796657860,
+        "updatedAtIso": "2026-12-07T15:37:40.000Z"
       },
-      "perEconomicShareNavUsd": 410.021,
-      "impliedSupplyUsd": 2596007.75
+      "perEconomicShareNavUsd": 368.87,
+      "impliedSupplyUsd": 2355342.17
     },
     {
       "symbol": "MSTRc",
@@ -156,20 +156,20 @@
       "iconUrl": "https://metadata.coinbase.com/equity_icons/496024423dd795f8b547ffa0668f12a1e6bf09af247534754546a1a6661c7969.png",
       "decimals": 8,
       "multiplier": 1,
-      "totalSupply": 25090.978,
+      "totalSupply": 25952.978,
       "firstMintDate": "2026-09-03T18:11:53Z",
       "adgmIsin": "AE000A4AWGY7",
       "chainlinkNav": {
         "navFeedAddress": "0xB3cE282CD188b35DA0E38D8Bc7d58e33173D202a",
         "decimals": 8,
-        "answerRaw": "7994062500",
-        "navUsd": 79.9406,
-        "roundId": "36893488147419108290",
-        "updatedAt": 1796049439,
-        "updatedAtIso": "2026-11-30T14:37:19.000Z"
+        "answerRaw": "6500325000",
+        "navUsd": 65.0032,
+        "roundId": "36893488147419109029",
+        "updatedAt": 1796658405,
+        "updatedAtIso": "2026-12-07T15:46:45.000Z"
       },
-      "perEconomicShareNavUsd": 79.9406,
-      "impliedSupplyUsd": 2005787.84
+      "perEconomicShareNavUsd": 65.0032,
+      "impliedSupplyUsd": 1687026.62
     },
     {
       "symbol": "CRCLc",
@@ -182,20 +182,20 @@
       "iconUrl": "https://metadata.coinbase.com/equity_icons/f217835f2637739f460cc9335a59ec96011c1b9510a40cee3243aeef50eb7a45.png",
       "decimals": 8,
       "multiplier": 1,
-      "totalSupply": 3657.4314,
+      "totalSupply": 4278.4545,
       "firstMintDate": "2026-10-26T21:53:11Z",
       "adgmIsin": "AE000A4AXGG2",
       "chainlinkNav": {
         "navFeedAddress": "0x0231cF2635D1E17bB5c2462cc7504Ba1fBd61f33",
         "decimals": 8,
-        "answerRaw": "4957500000",
-        "navUsd": 49.575,
-        "roundId": "36893488147419108078",
-        "updatedAt": 1796049669,
-        "updatedAtIso": "2026-11-30T14:41:09.000Z"
+        "answerRaw": "4634972500",
+        "navUsd": 46.3497,
+        "roundId": "36893488147419108593",
+        "updatedAt": 1796658542,
+        "updatedAtIso": "2026-12-07T15:49:02.000Z"
       },
-      "perEconomicShareNavUsd": 49.575,
-      "impliedSupplyUsd": 181317.16
+      "perEconomicShareNavUsd": 46.3497,
+      "impliedSupplyUsd": 198305.08
     },
     {
       "symbol": "SANc",
@@ -226,20 +226,20 @@
       "iconUrl": "https://metadata.coinbase.com/equity_icons/873819f4b14efe44b94abecbc8e8864d2998163abd0ca55b449ee6eb07d0d94c.png",
       "decimals": 8,
       "multiplier": 1.0005003893019802,
-      "totalSupply": 5838.2536,
+      "totalSupply": 6086.1296,
       "firstMintDate": "2026-08-12T12:54:19Z",
       "adgmIsin": "AE000A4AV8C6",
       "chainlinkNav": {
         "navFeedAddress": "0x787f13dEa48Db0897CbCDD985de77809D837F988",
         "decimals": 8,
-        "answerRaw": "35879455315",
-        "navUsd": 358.7946,
-        "roundId": "36893488147419103880",
-        "updatedAt": 1796000418,
-        "updatedAtIso": "2026-11-30T01:00:18.000Z"
+        "answerRaw": "34795702688",
+        "navUsd": 347.957,
+        "roundId": "36893488147419103919",
+        "updatedAt": 1796658020,
+        "updatedAtIso": "2026-12-07T15:40:20.000Z"
       },
-      "perEconomicShareNavUsd": 358.7946,
-      "impliedSupplyUsd": 2094733.87
+      "perEconomicShareNavUsd": 347.957,
+      "impliedSupplyUsd": 2117711.39
     },
     {
       "symbol": "GMEc",
@@ -270,7 +270,7 @@
       "iconUrl": "https://metadata.coinbase.com/equity_icons/cb8ee560fcd2d52473592e8dbbe3ab4f3e75f4732405a1acbfff8dfc652dd602.png",
       "decimals": 8,
       "multiplier": 1,
-      "totalSupply": 2998.7874,
+      "totalSupply": 3221.3766,
       "firstMintDate": "2026-09-24T19:29:27Z",
       "adgmIsin": "AE000A4AXGM0",
       "chainlinkNav": null,
@@ -288,7 +288,7 @@
       "iconUrl": "https://metadata.coinbase.com/equity_icons/82d198cb98731cba0ce74c93cbb9bf9a2788182a335de038c3b926a56f5461f1.png",
       "decimals": 8,
       "multiplier": 1,
-      "totalSupply": 5403.9169,
+      "totalSupply": 5764.3177,
       "firstMintDate": "2026-11-10T20:03:51Z",
       "adgmIsin": "AE000A4AXGK4",
       "chainlinkNav": null,
@@ -298,28 +298,28 @@
   ],
   "navBackedStocks": [
     {
-      "symbol": "NVDAc",
-      "name": "NVIDIA Corporation",
-      "contractAddress": "0xb20000000000000000000078ee7ce2fE4908108C",
-      "iconUrl": "https://metadata.coinbase.com/equity_icons/1fee9b7a44e800d438dd9d96c3283e05784c925c2c871a48ff735950740b551a.png",
-      "multiplier": 1.0005379395763694,
-      "totalSupply": 73235.70426362,
-      "navUsd": 148.3297,
-      "perEconomicShareNavUsd": 148.3297,
-      "navFeedAddress": "0x04689a41629776563E6822F76f2e57D148d28513",
-      "updatedAtIso": "2026-11-30T14:41:41.000Z"
-    },
-    {
       "symbol": "GOOGLc",
       "name": "Alphabet Inc.",
       "contractAddress": "0xb2000000000000000000002D0BA3164cc74f58B7",
       "iconUrl": "https://metadata.coinbase.com/equity_icons/0e80e31df40f7c42b49a3c7f6d23c6351625d73f235aeb69006ddee9221702b0.png",
       "multiplier": 1.0003771186767842,
-      "totalSupply": 38252.92337478,
-      "navUsd": 283.0329,
-      "perEconomicShareNavUsd": 283.0329,
+      "totalSupply": 37225.31090708,
+      "navUsd": 289.2103,
+      "perEconomicShareNavUsd": 289.2103,
       "navFeedAddress": "0x5bF49E0ffA937CE2FfF033c739aD7C634c4D34F2",
-      "updatedAtIso": "2026-11-30T14:36:18.000Z"
+      "updatedAtIso": "2026-12-07T14:42:36.000Z"
+    },
+    {
+      "symbol": "NVDAc",
+      "name": "NVIDIA Corporation",
+      "contractAddress": "0xb20000000000000000000078ee7ce2fE4908108C",
+      "iconUrl": "https://metadata.coinbase.com/equity_icons/1fee9b7a44e800d438dd9d96c3283e05784c925c2c871a48ff735950740b551a.png",
+      "multiplier": 1.0005379395763694,
+      "totalSupply": 81980.00036043,
+      "navUsd": 131.0104,
+      "perEconomicShareNavUsd": 131.0104,
+      "navFeedAddress": "0x04689a41629776563E6822F76f2e57D148d28513",
+      "updatedAtIso": "2026-12-07T15:35:51.000Z"
     },
     {
       "symbol": "METAc",
@@ -327,11 +327,11 @@
       "contractAddress": "0xb2000000000000000000008bC8786B856E61707C",
       "iconUrl": "https://metadata.coinbase.com/equity_icons/1cedbfb3caee9498470945ff5041715b8c90921d904b3567a43bc4df82069e66.png",
       "multiplier": 1.0003137922895982,
-      "totalSupply": 9205.45474404,
-      "navUsd": 636.9347,
-      "perEconomicShareNavUsd": 636.9347,
+      "totalSupply": 9216.45129342,
+      "navUsd": 653.5845,
+      "perEconomicShareNavUsd": 653.5845,
       "navFeedAddress": "0x6526aE6797A76123638b863AeE4dD27Ba4E4b27D",
-      "updatedAtIso": "2026-11-30T14:39:41.000Z"
+      "updatedAtIso": "2026-12-07T15:46:08.000Z"
     },
     {
       "symbol": "SPCXc",
@@ -339,23 +339,11 @@
       "contractAddress": "0xb2000000000000000000007b9fcbd005511aCBd5",
       "iconUrl": "https://metadata.coinbase.com/equity_icons/79fa65beabbe27c7b84a38b8f67a492793a0c203a5312c8feddc23e4b7c66b79.png",
       "multiplier": 1,
-      "totalSupply": 31705.21302107,
-      "navUsd": 135.4207,
-      "perEconomicShareNavUsd": 135.4207,
+      "totalSupply": 33172.16034515,
+      "navUsd": 130.9044,
+      "perEconomicShareNavUsd": 130.9044,
       "navFeedAddress": "0x6A634B235903C4ad6376892180d6fF8612e3Fa68",
-      "updatedAtIso": "2026-11-30T14:40:37.000Z"
-    },
-    {
-      "symbol": "TSLAc",
-      "name": "Tesla Inc.",
-      "contractAddress": "0xb2000000000000000000001e800a7f5189430cD0",
-      "iconUrl": "https://metadata.coinbase.com/equity_icons/a3b67028295d0e9fa3182c867b8a9afed5ebcbd8c012de3a46e160ae5e490980.png",
-      "multiplier": 1,
-      "totalSupply": 6331.40192677,
-      "navUsd": 410.021,
-      "perEconomicShareNavUsd": 410.021,
-      "navFeedAddress": "0xFaf869185383a24F8cb00e27BdA6b63B9905DCb4",
-      "updatedAtIso": "2026-11-30T14:40:58.000Z"
+      "updatedAtIso": "2026-12-07T15:39:48.000Z"
     },
     {
       "symbol": "AMZNc",
@@ -363,23 +351,23 @@
       "contractAddress": "0xb200000000000000000000d9192b6B456483C2E8",
       "iconUrl": "https://metadata.coinbase.com/equity_icons/06d3c2cac2c89e3a8bc4b2fe40ff259f104b55244321dea400e44b22f215896b.png",
       "multiplier": 1,
-      "totalSupply": 9780.50295316,
-      "navUsd": 256.905,
-      "perEconomicShareNavUsd": 256.905,
+      "totalSupply": 10349.50295316,
+      "navUsd": 256.9415,
+      "perEconomicShareNavUsd": 256.9415,
       "navFeedAddress": "0x06A8E4b3aBB3B7543d8396FB2B763d22820cB295",
-      "updatedAtIso": "2026-11-30T13:35:09.000Z"
+      "updatedAtIso": "2026-12-07T15:23:20.000Z"
     },
     {
-      "symbol": "SNDKc",
-      "name": "Sandisk Corporation",
-      "contractAddress": "0xb200000000000000000000397293Cb8cda9a10c5",
-      "iconUrl": "https://metadata.coinbase.com/equity_icons/495de6bc9902690826d533b9506494890f59d611d10f04231c00936f659bb0cb.png",
-      "multiplier": 8,
-      "totalSupply": 2978.28853669,
-      "navUsd": 751.6354,
-      "perEconomicShareNavUsd": 93.9544,
-      "navFeedAddress": "0x388b0dC46C0Fb05A74BeE0994fa5b02c6Fcca2eA",
-      "updatedAtIso": "2026-11-30T14:38:06.000Z"
+      "symbol": "TSLAc",
+      "name": "Tesla Inc.",
+      "contractAddress": "0xb2000000000000000000001e800a7f5189430cD0",
+      "iconUrl": "https://metadata.coinbase.com/equity_icons/a3b67028295d0e9fa3182c867b8a9afed5ebcbd8c012de3a46e160ae5e490980.png",
+      "multiplier": 1,
+      "totalSupply": 6385.29066844,
+      "navUsd": 368.87,
+      "perEconomicShareNavUsd": 368.87,
+      "navFeedAddress": "0xFaf869185383a24F8cb00e27BdA6b63B9905DCb4",
+      "updatedAtIso": "2026-12-07T15:37:40.000Z"
     },
     {
       "symbol": "AAPLc",
@@ -387,11 +375,23 @@
       "contractAddress": "0xb200000000000000000000C2e324d24d7eEcd1fb",
       "iconUrl": "https://metadata.coinbase.com/equity_icons/873819f4b14efe44b94abecbc8e8864d2998163abd0ca55b449ee6eb07d0d94c.png",
       "multiplier": 1.0005003893019802,
-      "totalSupply": 5838.25362007,
-      "navUsd": 358.7946,
-      "perEconomicShareNavUsd": 358.7946,
+      "totalSupply": 6086.12958546,
+      "navUsd": 347.957,
+      "perEconomicShareNavUsd": 347.957,
       "navFeedAddress": "0x787f13dEa48Db0897CbCDD985de77809D837F988",
-      "updatedAtIso": "2026-11-30T01:00:18.000Z"
+      "updatedAtIso": "2026-12-07T15:40:20.000Z"
+    },
+    {
+      "symbol": "SNDKc",
+      "name": "Sandisk Corporation",
+      "contractAddress": "0xb200000000000000000000397293Cb8cda9a10c5",
+      "iconUrl": "https://metadata.coinbase.com/equity_icons/495de6bc9902690826d533b9506494890f59d611d10f04231c00936f659bb0cb.png",
+      "multiplier": 8,
+      "totalSupply": 2562.03853669,
+      "navUsd": 733.24,
+      "perEconomicShareNavUsd": 91.655,
+      "navFeedAddress": "0x388b0dC46C0Fb05A74BeE0994fa5b02c6Fcca2eA",
+      "updatedAtIso": "2026-12-07T15:48:50.000Z"
     },
     {
       "symbol": "MSTRc",
@@ -399,11 +399,11 @@
       "contractAddress": "0xb2000000000000000000004884b426556b92883d",
       "iconUrl": "https://metadata.coinbase.com/equity_icons/496024423dd795f8b547ffa0668f12a1e6bf09af247534754546a1a6661c7969.png",
       "multiplier": 1,
-      "totalSupply": 25090.97804302,
-      "navUsd": 79.9406,
-      "perEconomicShareNavUsd": 79.9406,
+      "totalSupply": 25952.97804302,
+      "navUsd": 65.0032,
+      "perEconomicShareNavUsd": 65.0032,
       "navFeedAddress": "0xB3cE282CD188b35DA0E38D8Bc7d58e33173D202a",
-      "updatedAtIso": "2026-11-30T14:37:19.000Z"
+      "updatedAtIso": "2026-12-07T15:46:45.000Z"
     },
     {
       "symbol": "ANTc",
@@ -411,11 +411,11 @@
       "contractAddress": "0xb20000000000000000000016e38FD364d271Ba28",
       "iconUrl": "https://metadata.coinbase.com/equity_icons/8ab0b05f5367f9125e4c94b1c792d6c31c784dddeb42a3fcbf93b242e8f8645d.png",
       "multiplier": 1,
-      "totalSupply": 14600.41949701,
-      "navUsd": 98.95,
-      "perEconomicShareNavUsd": 98.95,
+      "totalSupply": 12391.92986386,
+      "navUsd": 118.045,
+      "perEconomicShareNavUsd": 118.045,
       "navFeedAddress": "0xeEDc7412E991a3F2BD693eb2aC7fB0F27d4660dA",
-      "updatedAtIso": "2026-11-30T14:40:16.000Z"
+      "updatedAtIso": "2026-12-07T15:44:07.000Z"
     },
     {
       "symbol": "MSFTc",
@@ -423,23 +423,11 @@
       "contractAddress": "0xB200000000000000000000Ab99cFa739E253872B",
       "iconUrl": "https://metadata.coinbase.com/equity_icons/e90930ade985016f48816c6bd9fd1e8274b28507f4833881b3a16c77c2a3e2e7.png",
       "multiplier": 1,
-      "totalSupply": 2577.25172352,
-      "navUsd": 491.65,
-      "perEconomicShareNavUsd": 491.65,
+      "totalSupply": 2753.41979479,
+      "navUsd": 455.4823,
+      "perEconomicShareNavUsd": 455.4823,
       "navFeedAddress": "0xeB10A6c9aa7E537aEd766C08c35Dae35B321b18c",
-      "updatedAtIso": "2026-11-30T14:38:58.000Z"
-    },
-    {
-      "symbol": "CRCLc",
-      "name": "Circle Internet Group Inc.",
-      "contractAddress": "0xB20000000000000000000019f6E7C675b73C2e4D",
-      "iconUrl": "https://metadata.coinbase.com/equity_icons/f217835f2637739f460cc9335a59ec96011c1b9510a40cee3243aeef50eb7a45.png",
-      "multiplier": 1,
-      "totalSupply": 3657.4313546,
-      "navUsd": 49.575,
-      "perEconomicShareNavUsd": 49.575,
-      "navFeedAddress": "0x0231cF2635D1E17bB5c2462cc7504Ba1fBd61f33",
-      "updatedAtIso": "2026-11-30T14:41:09.000Z"
+      "updatedAtIso": "2026-12-07T15:34:50.000Z"
     },
     {
       "symbol": "INTCc",
@@ -447,11 +435,23 @@
       "contractAddress": "0xB2000000000000000000004AFF16039bA04bdFBc",
       "iconUrl": "https://metadata.coinbase.com/equity_icons/cc2d84b704e34b83b5fc1f3b0e89c67e5ccc9142e666a50a5cbde261cf09e2aa.png",
       "multiplier": 1,
-      "totalSupply": 2699.93638445,
-      "navUsd": 58.0925,
-      "perEconomicShareNavUsd": 58.0925,
+      "totalSupply": 3673.28145788,
+      "navUsd": 55.515,
+      "perEconomicShareNavUsd": 55.515,
       "navFeedAddress": "0xAB657C39bac0D5886250D70849e2E3E008F2EECB",
-      "updatedAtIso": "2026-11-30T14:41:48.000Z"
+      "updatedAtIso": "2026-12-07T15:43:50.000Z"
+    },
+    {
+      "symbol": "CRCLc",
+      "name": "Circle Internet Group Inc.",
+      "contractAddress": "0xB20000000000000000000019f6E7C675b73C2e4D",
+      "iconUrl": "https://metadata.coinbase.com/equity_icons/f217835f2637739f460cc9335a59ec96011c1b9510a40cee3243aeef50eb7a45.png",
+      "multiplier": 1,
+      "totalSupply": 4278.45448873,
+      "navUsd": 46.3497,
+      "perEconomicShareNavUsd": 46.3497,
+      "navFeedAddress": "0x0231cF2635D1E17bB5c2462cc7504Ba1fBd61f33",
+      "updatedAtIso": "2026-12-07T15:49:02.000Z"
     }
   ],
   "corporateActionHighlights": [
@@ -460,8 +460,8 @@
       "name": "Sandisk Corporation",
       "contractAddress": "0xb200000000000000000000397293Cb8cda9a10c5",
       "multiplier": 8,
-      "totalSupply": 2978.28853669,
-      "navUsd": 751.6354
+      "totalSupply": 2562.03853669,
+      "navUsd": 733.24
     },
     {
       "symbol": "PMc",
@@ -508,39 +508,39 @@
       "name": "NVIDIA Corporation",
       "contractAddress": "0xb20000000000000000000078ee7ce2fE4908108C",
       "multiplier": 1.0005379395763694,
-      "totalSupply": 73235.70426362,
-      "navUsd": 148.3297
+      "totalSupply": 81980.00036043,
+      "navUsd": 131.0104
     },
     {
       "symbol": "AAPLc",
       "name": "Apple Inc.",
       "contractAddress": "0xb200000000000000000000C2e324d24d7eEcd1fb",
       "multiplier": 1.0005003893019802,
-      "totalSupply": 5838.25362007,
-      "navUsd": 358.7946
+      "totalSupply": 6086.12958546,
+      "navUsd": 347.957
     },
     {
       "symbol": "GOOGLc",
       "name": "Alphabet Inc.",
       "contractAddress": "0xb2000000000000000000002D0BA3164cc74f58B7",
       "multiplier": 1.0003771186767842,
-      "totalSupply": 38252.92337478,
-      "navUsd": 283.0329
+      "totalSupply": 37225.31090708,
+      "navUsd": 289.2103
     },
     {
       "symbol": "METAc",
       "name": "Meta Platforms Inc.",
       "contractAddress": "0xb2000000000000000000008bC8786B856E61707C",
       "multiplier": 1.0003137922895982,
-      "totalSupply": 9205.45474404,
-      "navUsd": 636.9347
+      "totalSupply": 9216.45129342,
+      "navUsd": 653.5845
     },
     {
       "symbol": "MUc",
       "name": "Micron Technology Inc.",
       "contractAddress": "0xb200000000000000000000Fd2f87532B90095211",
       "multiplier": 1.0001006811764792,
-      "totalSupply": 1811.68833532,
+      "totalSupply": 1606.70897333,
       "navUsd": null
     },
     {
@@ -548,7 +548,7 @@
       "name": "Oracle Corporation",
       "contractAddress": "0xb200000000000000000000347AFbA223D7B6b63C",
       "multiplier": 1.0000399883233386,
-      "totalSupply": 3524.05427903,
+      "totalSupply": 3821.08891777,
       "navUsd": null
     },
     {
@@ -556,7 +556,7 @@
       "name": "Marvell Technology, Inc.",
       "contractAddress": "0xB200000000000000000000eC3c4c7395Cc609813",
       "multiplier": 1.0000018650482796,
-      "totalSupply": 971.65659567,
+      "totalSupply": 940.85495021,
       "navUsd": null
     }
   ]

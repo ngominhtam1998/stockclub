@@ -6,7 +6,12 @@ import { fileURLToPath } from "node:url";
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUT_PATH = resolve(__dirname, "../web/data/community_feed.json");
 
-const BASE_MAINNET_RPC = "https://mainnet.base.org";
+const BASE_MAINNET_RPCS = [
+  "https://base-rpc.publicnode.com",
+  "https://mainnet.base.org",
+  "https://1rpc.io/base",
+];
+const BASE_MAINNET_RPC = BASE_MAINNET_RPCS[0];
 const STOCKS_URL = "https://api.coinbase.com/v1/tokenized-stocks";
 const NAV_FEEDS_URL = "https://api.coinbase.com/v1/tokenized-stocks/nav-feeds";
 
@@ -68,14 +73,49 @@ async function readChainlinkNavs(navFeeds) {
         params: [{ to: slice[j].nav_feed_address, data: "0x313ce567" }, "latest"], // decimals()
       });
     }
-    const res = await fetch(BASE_MAINNET_RPC, {
-      method: "POST",
-      headers: { "content-type": "application/json" },
-      body: JSON.stringify(batch),
-    });
-    if (!res.ok) throw new Error(`Base Mainnet RPC HTTP ${res.status}`);
-    const results = await res.json();
-    for (const r of results) byId.set(r.id, r.result);
+    let results = null;
+    for (const rpcUrl of BASE_MAINNET_RPCS) {
+      try {
+        const res = await fetch(rpcUrl, {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify(batch),
+        });
+        if (!res.ok) continue;
+        const parsed = await res.json();
+        if (Array.isArray(parsed)) {
+          results = parsed;
+          break;
+        }
+      } catch {}
+    }
+    if (!results) throw new Error("All Base Mainnet RPCs failed on Chainlink batch");
+    for (const r of results) {
+      if (r && !r.error && r.result && r.result !== "0x") byId.set(r.id, r.result);
+    }
+  }
+
+  // Retry any individually dropped Chainlink calls via fallback RPCs
+  for (let i = 0; i < navFeeds.length; i++) {
+    const f = navFeeds[i];
+    for (const [id, sel] of [[i * 2 + 1, "0xfeaf968c"], [i * 2 + 2, "0x313ce567"]]) {
+      if (byId.has(id)) continue;
+      for (const rpcUrl of BASE_MAINNET_RPCS) {
+        try {
+          const res = await fetch(rpcUrl, {
+            method: "POST",
+            headers: { "content-type": "application/json" },
+            body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "eth_call", params: [{ to: f.nav_feed_address, data: sel }, "latest"] }),
+          });
+          if (!res.ok) continue;
+          const j = await res.json();
+          if (j && !j.error && j.result && j.result !== "0x") {
+            byId.set(id, j.result);
+            break;
+          }
+        } catch {}
+      }
+    }
   }
 
   const out = new Map();
