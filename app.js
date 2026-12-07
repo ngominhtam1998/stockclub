@@ -299,7 +299,7 @@ function renderMainnetFeedTable() {
         <tr>
           <td>
             <div class="ticker-cell">
-              ${c.iconUrl ? `<img class="ticker-icon" src="${c.iconUrl}" alt="${c.symbol}" loading="lazy" />` : ""}
+              ${c.iconUrl ? `<img class="ticker-icon" src="${c.iconUrl}" alt="${c.symbol}" onerror="this.style.display='none'" />` : ""}
               <div>
                 <strong>${c.clubName}</strong>
                 <div class="mono-dim">${c.name}</div>
